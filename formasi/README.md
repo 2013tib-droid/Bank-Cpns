@@ -8,6 +8,7 @@ misalnya `kementerian-keuangan.md`, `pemprov-jawa-barat.md`.
 | Instansi | Jenis | Total formasi | File |
 |---|---|---|---|
 | Badan Pemeriksa Keuangan (BPK) | Lembaga | 952 | [`bpk.md`](bpk.md) |
+| Kementerian Keuangan (Kemenkeu) | Kementerian | 1.915 | [`kementerian-keuangan.md`](kementerian-keuangan.md) |
 
 ## Template file instansi
 
