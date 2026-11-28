@@ -1,0 +1,31 @@
+# Formasi & Instansi
+
+Satu file per instansi, nama file pakai huruf kecil dan tanda hubung,
+misalnya `kementerian-keuangan.md`, `pemprov-jawa-barat.md`.
+
+## Daftar instansi
+
+| Instansi | Jenis | Total formasi | File |
+|---|---|---|---|
+| | | | |
+
+## Template file instansi
+
+```markdown
+# Nama Instansi
+
+- **Jenis:** Kementerian / Lembaga / Pemprov / Pemkab / Pemkot
+- **Total formasi:**
+- **Sumber:** [judul pengumuman](link)
+- **Diambil tanggal:** YYYY-MM-DD
+
+## Formasi
+
+| Jabatan | Kuota | Kualifikasi pendidikan | Lokasi | Jenis formasi |
+|---|---|---|---|---|
+| | | | | Umum / Cumlaude / Disabilitas / Putra-Putri Papua / dll |
+
+## Catatan
+
+- Syarat khusus instansi (IPK minimal, akreditasi, tinggi badan, dll)
+```
