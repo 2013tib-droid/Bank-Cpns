@@ -1,16 +1,16 @@
 # Syarat Pendaftaran CPNS 2026
 
-> Diperbarui: 2026-11-28 · Sumber syarat umum: Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), butir C.1
+> Diperbarui: 2026-11-28 · Sumber: Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), butir C.1; Pengumuman Kementerian HAM Nomor SEK-1143.KP.02.01 Tahun 2026 (27 November 2026), Bab IV, V, VII; Pengumuman Kementerian Hukum Nomor SEK.2-KP.02.01-326 (27 November 2026), Bab IV–V; **Kepmen PANRB Nomor 674 Tahun 2026** (20 November 2026), Lampiran I huruf C–E; Pengumuman Mahkamah Agung Nomor 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026), Bab IV–V — ketentuan nasional, diambil 2026-11-28
 
-Daftar di bawah dikutip dari pengumuman BPK. Sebagian besar adalah syarat umum CPNS, tetapi beberapa instansi bisa menambah syarat sendiri (misalnya IPK minimal). Syarat khusus per instansi ada di file masing-masing di [`../formasi/`](../formasi/).
+Daftar di bawah dikutip dari pengumuman BPK; pengumuman Kementerian HAM memuat syarat umum yang sama isinya. Pengumuman Kementerian Hukum juga mirip, dengan beberapa perbedaan yang ditandai di bawah. Sebagian besar adalah syarat umum CPNS, tetapi beberapa instansi bisa menambah syarat sendiri (misalnya IPK minimal). Syarat khusus per instansi ada di file masing-masing di [`../formasi/`](../formasi/).
 
 ## Syarat umum
 
 - Warga Negara Indonesia; bertakwa kepada Tuhan Yang Maha Esa; setia dan taat kepada Pancasila, UUD 1945, dan NKRI.
-- Usia minimal 18 tahun dan maksimal 35 tahun 0 bulan 0 hari saat mendaftar di SSCASN, berdasarkan tanggal lahir di ijazah.
+- Usia minimal 18 tahun dan maksimal 35 tahun 0 bulan 0 hari saat mendaftar di SSCASN, berdasarkan tanggal lahir di ijazah. **Pengecualian nasional (Kepmen 674/2026):** maksimal **40 tahun** untuk dokter/dokter gigi spesialis, dokter pendidik klinis, serta dosen, peneliti, dan perekayasa berkualifikasi doktor. **Kementerian Hukum membedakan per jenjang** (per 27 November 2026): S-2/S-1/D-IV 18–35 tahun, D-III 18–30 tahun, SLTA 18–28 tahun.
 - Tidak pernah dipidana penjara 2 tahun atau lebih berdasarkan putusan pengadilan berkekuatan hukum tetap.
 - Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri, atau tidak dengan hormat, sebagai PNS, PPPK, Prajurit TNI, Anggota Polri, atau pemberhentian setara sebagai pegawai swasta/BUMN/BUMD.
-- Tidak berkedudukan sebagai CPNS, PNS, Prajurit TNI, atau Anggota Polri.
+- Tidak berkedudukan sebagai CPNS, PNS, Prajurit TNI, atau Anggota Polri. Kementerian Hukum menambahkan: tidak sedang menjalani perjanjian/kontrak kerja/ikatan dinas dengan pihak mana pun.
 - Tidak pernah melakukan/terlibat pelanggaran seleksi dalam 3 tahun terakhir.
 - Tidak berstatus peserta lulus seleksi calon ASN yang sedang dalam proses pengusulan NIP.
 - Tidak sedang mengikuti seleksi pengadaan ASN lainnya.
@@ -18,10 +18,40 @@ Daftar di bawah dikutip dari pengumuman BPK. Sebagian besar adalah syarat umum C
 - Kualifikasi pendidikan sesuai persyaratan jabatan.
 - Sehat jasmani dan rohani sesuai persyaratan jabatan.
 - Tidak mengonsumsi/menggunakan NAPZA.
-- Bersedia ditempatkan di seluruh wilayah NKRI.
-- Lulusan dalam negeri: ijazah dari perguruan tinggi dan/atau prodi terakreditasi BAN-PT/LAM pada saat kelulusan. (BPK menambahkan **IPK minimal 3,00**.)
+- Bersedia ditempatkan di seluruh wilayah NKRI (Kepmen 674/2026: "atau negara lain yang ditentukan oleh Instansi Pemerintah").
+- Memiliki sertifikasi keahlian yang masih berlaku dari lembaga profesi berwenang, untuk jabatan yang mempersyaratkannya (Kepmen 674/2026).
+- Syarat lain sesuai kebutuhan jabatan dapat ditetapkan Pejabat Pembina Kepegawaian (Kepmen 674/2026) — ini dasar instansi menambah syarat sendiri, mis. batas usia per jenjang di Kementerian Hukum atau IPK minimal.
+- Lulusan dalam negeri: ijazah dari perguruan tinggi dan/atau prodi terakreditasi BAN-PT/LAM pada saat kelulusan. IPK minimal berbeda per instansi: BPK **3,00**, Kementerian HAM **2,75**, Kementerian Hukum **2,75** (termasuk D-III).
 - Lulusan luar negeri: dokumen penyetaraan dari kementerian bidang pendidikan tinggi, sains, dan teknologi dan/atau kementerian agama.
-- Hanya boleh mendaftar pada 1 jabatan di 1 instansi.
+- Hanya boleh mendaftar pada 1 jabatan di 1 instansi. Akun SSCASN hanya bisa dibuat 1 kali (Kementerian HAM); memakai 2 NIK = gugur.
+- Ijazah asli, surat keterangan sehat, dan surat bebas NAPZA diunggah saat pengisian DRH setelah lulus akhir (Kementerian HAM).
+
+## Kebutuhan khusus (Kepmen PANRB 674/2026)
+
+Jenis kebutuhan PNS 2026 dibagi menjadi **umum** dan **khusus**. Kebutuhan khusus:
+
+| Jenis | Instansi | Syarat tambahan pelamar |
+|---|---|---|
+| Putra/putri lulusan terbaik "dengan pujian" (cumlaude) | Pusat & daerah | Minimal S-1/D-IV. Lulusan dalam negeri: predikat "dengan pujian" dari PT **dan** prodi terakreditasi A/Unggul pada saat lulus (sesuai tanggal di ijazah). Lulusan luar negeri: dokumen penyetaraan ijazah + dokumen kesetaraan predikat cumlaude dari kementerian dikti/agama |
+| Penyandang disabilitas | Pusat & daerah | Surat keterangan dokter RS pemerintah/Puskesmas (jenis & derajat disabilitas) + video singkat kegiatan sehari-hari sesuai jabatan |
+| Diaspora | Pusat & daerah | WNI berpaspor RI yang masih berlaku, menetap di luar negeri dan bekerja sebagai tenaga profesional minimal 2 tahun (surat rekomendasi tempat kerja); tidak sedang menempuh pascadoktoral yang dibiayai pemerintah; surat pernyataan bermeterai bebas masalah hukum dan tidak terafiliasi ideologi yang bertentangan dengan Pancasila. Hanya untuk jabatan dosen/peneliti/perekayasa (min. S-2) dan dokter/dokter pendidik klinis (min. dokter spesialis) |
+| Putra/putri Papua | Pusat saja | Akta kelahiran/surat keterangan lahir + surat keterangan kepala desa/kepala suku |
+| Olahragawan berprestasi | Kemenpora saja | Merujuk Permenpora 17/2023 |
+
+Catatan lain dari Kepmen:
+
+- Instansi wajib mengalokasikan minimal **2%** kebutuhan untuk penyandang disabilitas (bisa kurang dengan persetujuan Menteri PANRB). Pengumuman tidak boleh mencantumkan syarat keterbatasan fisik yang tidak sesuai kompetensi jabatan.
+- Penyandang disabilitas boleh melamar di kebutuhan umum atau kebutuhan khusus lain, asalkan ijazahnya sesuai dan saat mendaftar di SSCASN menyatakan diri penyandang disabilitas (dengan surat keterangan + video yang sama).
+- Pelamar diaspora yang ternyata tidak sesuai surat pernyataannya, atau lulusan luar negeri yang tidak bisa melampirkan ijazah yang sudah disetarakan, dapat dibatalkan kelulusannya.
+- Instansi bisa memasang syarat lebih ketat. Contoh: Kementerian Hukum hanya menerima surat dokter dari RS Pemerintah/RS TNI/Polri (lihat bagian dokumen di bawah).
+
+Nilai ambang batas SKD per jenis kebutuhan ada di [`../passing-grade/README.md`](../passing-grade/README.md).
+
+## Syarat khusus jabatan fungsional Guru (Kepmen PANRB 674/2026, huruf E)
+
+- Minimal S-1/D-IV **dan** memiliki sertifikat pendidik.
+- Sertifikat pendidik wajib linier dengan mata pelajaran yang dilamar, sesuai Keputusan Dirjen Guru dan Tenaga Kependidikan Nomor 59 Tahun 2026.
+- Sertifikat pendidik terdaftar di pangkalan data kementerian pendidikan dasar dan menengah.
 
 ## Syarat khusus jabatan fungsional kesehatan
 
@@ -43,15 +73,41 @@ Rincian lengkap di file instansi masing-masing.
 
 ## Dokumen yang diunggah
 
-Belum diisi untuk BPK — rincian dokumen BPK ada di Lampiran 4 pengumuman, yang belum masuk ke repo. Daftar dokumen Mahkamah Agung (tanpa format/ukuran file) ada di [`mahkamah-agung.md`](../formasi/mahkamah-agung.md#dokumen-yang-diunggah-sscasn).
+Rincian dokumen BPK ada di Lampiran 4 pengumumannya, yang belum masuk ke repo. Di bawah ini dokumen menurut **pengumuman Kementerian HAM** (Bab VII) — instansi lain bisa berbeda. Daftar dokumen **Mahkamah Agung** (tanpa format/ukuran file) ada di [`mahkamah-agung.md`](../formasi/mahkamah-agung.md#dokumen-yang-diunggah-sscasn).
 
 | Dokumen | Format | Ukuran maks | Keterangan |
 |---|---|---|---|
-| | | | |
+| Surat Lamaran dan Pernyataan (diunduh dari SSCASN) | scan berwarna | tidak disebut | Ditandatangani basah/elektronik + meterai Rp10.000 (tempel atau e-meterai). Semua jenjang. |
+| Transkrip nilai asli | scan berwarna | tidak disebut | Non-SLTA. KemenHAM: IPK ≥ 2,75 |
+| Surat penyetaraan ijazah | scan berwarna | tidak disebut | Khusus lulusan luar negeri; digabung dengan transkrip |
+| Bukti akreditasi prodi/PT | tangkapan layar / scan | tidak disebut | Dari https://banpt.or.id, surat akreditasi kementerian, atau PDDikti (termasuk LAM). Non-SLTA |
+| Surat keterangan dokter + video singkat | scan berwarna / video | tidak disebut | Kebutuhan disabilitas |
+| Transkrip/SKL berpredikat "dengan pujian" + bukti akreditasi A/Unggul | scan berwarna | tidak disebut | Kebutuhan cumlaude |
+| Akta kelahiran/surat keterangan lahir + surat keterangan kepala desa/kepala suku | scan berwarna | tidak disebut | Kebutuhan Putra/Putri Papua |
+
+Dokumen **Kementerian Hukum** (Bab V) pada dasarnya sama, dengan perbedaan berikut — rincian di [`../formasi/kementerian-hukum.md`](../formasi/kementerian-hukum.md):
+
+- Surat lamaran + surat pernyataan digabung 1 file, ditandatangani pena tinta hitam + meterai Rp10.000; ijazah + transkrip digabung 1 file. Semua scan berwarna dari dokumen asli.
+- Cumlaude yang lulus mulai 28 Agustus 2025 wajib menambah dokumen kriteria predikat kelulusan dari PT (Permendiktisaintek 39/2025); dokumen akreditasi A/Unggul tidak digabung dengan ijazah/transkrip.
+- Disabilitas: surat dokter dari RS Pemerintah atau RS TNI/Polri (bukan Puskesmas); video diunggah ke YouTube dan tautannya diisi di SSCASN. Hanya disabilitas fisik.
+- Orang Asli Papua: surat keterangan dari lurah/kepala desa/kepala suku/Ketua MRP + akta kelahiran/surat keterangan lahir Disdukcapil.
 
 ## Link resmi
 
 - SSCASN: https://sscasn.bkn.go.id
 - BKN: https://www.bkn.go.id
+- Pendaftaran: https://daftar-sscasn.bkn.go.id
 - BPK: https://rekrutmen-asn.bpk.go.id
+- Kementerian HAM: https://kemenham.go.id
 - Mahkamah Agung: https://www.mahkamahagung.go.id · https://rekrutmen.mahkamahagung.go.id/cpns2026
+- Kementerian Hukum: https://casn.kemenkum.go.id · helpdesk https://layanan-casn.kemenkum.go.id
+- Cek akreditasi BAN-PT: https://service.banpt.or.id/bianglala/bianglala.php
+- Buku petunjuk SSCASN: https://sscasn.bkn.go.id/buku-petunjuk/
+
+## Riwayat perubahan
+
+- 2026-11-28 — Data awal dari pengumuman BPK.
+- 2026-11-28 — Ditambah IPK minimal KemenHAM (2,75), tabel dokumen unggah dari pengumuman Kementerian HAM SEK-1143.KP.02.01/2026, dan link pendaftaran.
+- 2026-11-28 — Ditambah perbedaan syarat dari Pengumuman Kementerian Hukum SEK.2-KP.02.01-326: batas usia per jenjang, larangan kontrak kerja/ikatan dinas, IPK 2,75 (termasuk D-III), catatan dokumen unggah, dan link. Syarat lama tidak diubah.
+- 2026-11-28 — Ditambah ketentuan nasional dari Kepmen PANRB 674/2026: pengecualian usia 40 tahun, sertifikasi keahlian, dasar syarat tambahan instansi, tabel kebutuhan khusus (cumlaude, disabilitas, diaspora, Papua, olahragawan), dan syarat JF Guru. Syarat lama tidak diubah; batas usia per jenjang Kemenkum tidak bertentangan karena Kepmen mengizinkan syarat tambahan dari PPK.
+- 2026-11-28 — Ditambah ringkasan syarat khusus Mahkamah Agung (Pengumuman 34/SEK/PENG.KP1.1.2/XI/2026) dan link MA. Syarat lama tidak diubah.
