@@ -23,6 +23,12 @@ Daftar di bawah dikutip dari pengumuman BPK. Sebagian besar adalah syarat umum C
 - Lulusan luar negeri: dokumen penyetaraan dari kementerian bidang pendidikan tinggi, sains, dan teknologi dan/atau kementerian agama.
 - Hanya boleh mendaftar pada 1 jabatan di 1 instansi.
 
+## Syarat khusus jabatan fungsional kesehatan
+
+Pelamar CPNS/PPPK jabatan fungsional kesehatan (dokter, perawat, bidan, apoteker, nutrisionis, dll.) di instansi mana pun harus memenuhi kualifikasi pendidikan dan, untuk kualifikasi tertentu, memiliki STR. Rinciannya untuk 30 jabatan ada di [`syarat-jf-kesehatan.md`](syarat-jf-kesehatan.md).
+
+Sumber: Surat Edaran Dirjen SDM Kesehatan Kemenkes Nomor HK.02.02/F/4023/2026 (22 Oktober 2026), diambil 2026-11-28.
+
 ## Dokumen yang diunggah
 
 Belum diisi — rincian dokumen BPK ada di Lampiran 4 pengumuman, yang belum masuk ke repo.
