@@ -24,6 +24,10 @@ Pengumuman BPK, Kementerian HAM, dan Kementerian Hukum mengutip angka yang sama 
 - Peserta SKB paling banyak **3× jumlah kebutuhan jabatan**, dari pelamar yang memenuhi ambang batas SKD 2026 pada jenis kebutuhan yang dilamar dan berperingkat terbaik (Kepmen huruf F.6.e). Ini berlaku baik untuk yang memakai nilai SKD 2024 maupun yang ikut SKD 2026.
 - Jika nilai sama di batas peringkat: diurutkan TKP → TIU → TWK; jika masih sama, semua ikut SKB (pengumuman KemenHAM, bukan dari Kepmen).
 
+## Bobot SKD dan SKB
+
+Menurut Pengumuman Mahkamah Agung 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026): **SKD 40%, SKB 60%**; kelulusan akhir = integrasi keduanya oleh Panitia Seleksi Nasional. Komposisi SKB per jabatan MA ada di [`mahkamah-agung.md`](../formasi/mahkamah-agung.md#tahapan--bobot-nilai). Kementerian Hukum dan BPK juga memakai SKD 40% (lihat catatan di bagian skema penilaian).
+
 ## Memakai nilai SKD 2024 (Kepmen huruf F.6–F.7)
 
 Pelamar CPNS 2026 boleh memakai nilai SKD seleksi PNS TA 2024 dengan syarat:
@@ -33,6 +37,8 @@ Pelamar CPNS 2026 boleh memakai nilai SKD seleksi PNS TA 2024 dengan syarat:
 - jabatan dan/atau instansi boleh sama atau berbeda;
 - nilai memenuhi ambang batas SKD 2026 untuk jenis kebutuhan yang dilamar;
 - lulus seleksi administrasi 2026.
+
+Pengumuman Mahkamah Agung 34/SEK/PENG.KP1.1.2/XI/2026 (Bab VI butir 3) memuat ketentuan yang sama.
 
 Yang memilih nilai 2024 tidak bisa ikut SKD 2026. Yang ikut SKD 2026 memakai nilai 2026. Instansi mengumumkan siapa memakai nilai 2024 dan siapa ikut SKD 2026 bersama pengumuman hasil administrasi.
 

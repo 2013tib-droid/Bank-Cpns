@@ -1,6 +1,6 @@
 # Syarat Pendaftaran CPNS 2026
 
-> Diperbarui: 2026-11-28 · Sumber: Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), butir C.1; Pengumuman Kementerian HAM Nomor SEK-1143.KP.02.01 Tahun 2026 (27 November 2026), Bab IV, V, VII; Pengumuman Kementerian Hukum Nomor SEK.2-KP.02.01-326 (27 November 2026), Bab IV–V; **Kepmen PANRB Nomor 674 Tahun 2026** (20 November 2026), Lampiran I huruf C–E — ketentuan nasional, diambil 2026-11-28
+> Diperbarui: 2026-11-28 · Sumber: Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), butir C.1; Pengumuman Kementerian HAM Nomor SEK-1143.KP.02.01 Tahun 2026 (27 November 2026), Bab IV, V, VII; Pengumuman Kementerian Hukum Nomor SEK.2-KP.02.01-326 (27 November 2026), Bab IV–V; **Kepmen PANRB Nomor 674 Tahun 2026** (20 November 2026), Lampiran I huruf C–E — ketentuan nasional; Pengumuman Mahkamah Agung Nomor 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026), Bab IV–V · diambil 2026-11-28
 
 Daftar di bawah dikutip dari pengumuman BPK; pengumuman Kementerian HAM memuat syarat umum yang sama isinya. Pengumuman Kementerian Hukum juga mirip, dengan beberapa perbedaan yang ditandai di bawah. Sebagian besar adalah syarat umum CPNS, tetapi beberapa instansi bisa menambah syarat sendiri (misalnya IPK minimal). Syarat khusus per instansi ada di file masing-masing di [`../formasi/`](../formasi/).
 
@@ -59,9 +59,21 @@ Pelamar CPNS/PPPK jabatan fungsional kesehatan (dokter, perawat, bidan, apoteker
 
 Sumber: Surat Edaran Dirjen SDM Kesehatan Kemenkes Nomor HK.02.02/F/4023/2026 (22 Oktober 2026), diambil 2026-11-28.
 
+## Syarat khusus per instansi (ringkas)
+
+Rincian lengkap di file instansi masing-masing.
+
+- **BPK** — IPK minimal 3,00. → [`bpk.md`](../formasi/bpk.md)
+- **Mahkamah Agung** (Pengumuman 34/SEK/PENG.KP1.1.2/XI/2026, 27 November 2026) → [`mahkamah-agung.md`](../formasi/mahkamah-agung.md)
+  - Batas usia **25 tahun** untuk Pengadministrasi Perkantoran/Petugas Pengamanan Persidangan (SLTA); 35 tahun untuk jabatan lain.
+  - IPK ≥ 3,00 untuk Calon Hakim; ≥ 2,75 untuk jabatan S-1/D-III lain; SLTA rata-rata ijazah ≥ 7,0.
+  - Sertifikat TOEFL/IELTS (≤ 2 tahun) untuk semua jabatan kecuali SLTA; diserahkan setelah lulus SKD.
+  - SLTA: tinggi badan pria 165 cm / wanita 158 cm, belum menikah.
+  - SKL/ijazah sementara tidak diterima.
+
 ## Dokumen yang diunggah
 
-Rincian dokumen BPK ada di Lampiran 4 pengumumannya, yang belum masuk ke repo. Di bawah ini dokumen menurut **pengumuman Kementerian HAM** (Bab VII) — instansi lain bisa berbeda.
+Rincian dokumen BPK ada di Lampiran 4 pengumumannya, yang belum masuk ke repo. Di bawah ini dokumen menurut **pengumuman Kementerian HAM** (Bab VII) — instansi lain bisa berbeda. Daftar dokumen **Mahkamah Agung** (tanpa format/ukuran file) ada di [`mahkamah-agung.md`](../formasi/mahkamah-agung.md#dokumen-yang-diunggah-sscasn).
 
 | Dokumen | Format | Ukuran maks | Keterangan |
 |---|---|---|---|
@@ -87,6 +99,7 @@ Dokumen **Kementerian Hukum** (Bab V) pada dasarnya sama, dengan perbedaan berik
 - Pendaftaran: https://daftar-sscasn.bkn.go.id
 - BPK: https://rekrutmen-asn.bpk.go.id
 - Kementerian HAM: https://kemenham.go.id
+- Mahkamah Agung: https://www.mahkamahagung.go.id · https://rekrutmen.mahkamahagung.go.id/cpns2026
 - Kementerian Hukum: https://casn.kemenkum.go.id · helpdesk https://layanan-casn.kemenkum.go.id
 - Cek akreditasi BAN-PT: https://service.banpt.or.id/bianglala/bianglala.php
 - Buku petunjuk SSCASN: https://sscasn.bkn.go.id/buku-petunjuk/
@@ -97,3 +110,4 @@ Dokumen **Kementerian Hukum** (Bab V) pada dasarnya sama, dengan perbedaan berik
 - 2026-11-28 — Ditambah IPK minimal KemenHAM (2,75), tabel dokumen unggah dari pengumuman Kementerian HAM SEK-1143.KP.02.01/2026, dan link pendaftaran.
 - 2026-11-28 — Ditambah perbedaan syarat dari Pengumuman Kementerian Hukum SEK.2-KP.02.01-326: batas usia per jenjang, larangan kontrak kerja/ikatan dinas, IPK 2,75 (termasuk D-III), catatan dokumen unggah, dan link. Syarat lama tidak diubah.
 - 2026-11-28 — Ditambah ketentuan nasional dari Kepmen PANRB 674/2026: pengecualian usia 40 tahun, sertifikasi keahlian, dasar syarat tambahan instansi, tabel kebutuhan khusus (cumlaude, disabilitas, diaspora, Papua, olahragawan), dan syarat JF Guru. Syarat lama tidak diubah; batas usia per jenjang Kemenkum tidak bertentangan karena Kepmen mengizinkan syarat tambahan dari PPK.
+- 2026-11-28 — Ditambah ringkasan syarat khusus Mahkamah Agung (Pengumuman 34/SEK/PENG.KP1.1.2/XI/2026) dan link MA. Syarat lama tidak diubah.
