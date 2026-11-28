@@ -1,6 +1,6 @@
 # Syarat Pendaftaran CPNS 2026
 
-> Diperbarui: 2026-11-28 · Sumber: Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), butir C.1
+> Diperbarui: 2026-11-28 · Sumber syarat umum: Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), butir C.1
 
 Daftar di bawah dikutip dari pengumuman BPK. Sebagian besar adalah syarat umum CPNS, tetapi beberapa instansi bisa menambah syarat sendiri (misalnya IPK minimal). Syarat khusus per instansi ada di file masing-masing di [`../formasi/`](../formasi/).
 
@@ -29,9 +29,21 @@ Pelamar CPNS/PPPK jabatan fungsional kesehatan (dokter, perawat, bidan, apoteker
 
 Sumber: Surat Edaran Dirjen SDM Kesehatan Kemenkes Nomor HK.02.02/F/4023/2026 (22 Oktober 2026), diambil 2026-11-28.
 
+## Syarat khusus per instansi (ringkas)
+
+Rincian lengkap di file instansi masing-masing.
+
+- **BPK** — IPK minimal 3,00. → [`bpk.md`](../formasi/bpk.md)
+- **Mahkamah Agung** (Pengumuman 34/SEK/PENG.KP1.1.2/XI/2026, 27 November 2026) → [`mahkamah-agung.md`](../formasi/mahkamah-agung.md)
+  - Batas usia **25 tahun** untuk Pengadministrasi Perkantoran/Petugas Pengamanan Persidangan (SLTA); 35 tahun untuk jabatan lain.
+  - IPK ≥ 3,00 untuk Calon Hakim; ≥ 2,75 untuk jabatan S-1/D-III lain; SLTA rata-rata ijazah ≥ 7,0.
+  - Sertifikat TOEFL/IELTS (≤ 2 tahun) untuk semua jabatan kecuali SLTA; diserahkan setelah lulus SKD.
+  - SLTA: tinggi badan pria 165 cm / wanita 158 cm, belum menikah.
+  - SKL/ijazah sementara tidak diterima.
+
 ## Dokumen yang diunggah
 
-Belum diisi — rincian dokumen BPK ada di Lampiran 4 pengumuman, yang belum masuk ke repo.
+Belum diisi untuk BPK — rincian dokumen BPK ada di Lampiran 4 pengumuman, yang belum masuk ke repo. Daftar dokumen Mahkamah Agung (tanpa format/ukuran file) ada di [`mahkamah-agung.md`](../formasi/mahkamah-agung.md#dokumen-yang-diunggah-sscasn).
 
 | Dokumen | Format | Ukuran maks | Keterangan |
 |---|---|---|---|
@@ -42,3 +54,4 @@ Belum diisi — rincian dokumen BPK ada di Lampiran 4 pengumuman, yang belum mas
 - SSCASN: https://sscasn.bkn.go.id
 - BKN: https://www.bkn.go.id
 - BPK: https://rekrutmen-asn.bpk.go.id
+- Mahkamah Agung: https://www.mahkamahagung.go.id · https://rekrutmen.mahkamahagung.go.id/cpns2026

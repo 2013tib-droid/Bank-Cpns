@@ -14,6 +14,22 @@ Catatan: angka di atas berasal dari pengumuman BPK yang merujuk Kepmen PANRB 674
 
 Peserta yang lolos ke SKB paling banyak 3× jumlah kebutuhan per formasi, berdasarkan peringkat SKD.
 
+## Bobot SKD dan SKB
+
+Menurut Pengumuman Mahkamah Agung 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026): **SKD 40%, SKB 60%**; kelulusan akhir = integrasi keduanya oleh Panitia Seleksi Nasional. Komposisi SKB per jabatan MA ada di [`mahkamah-agung.md`](../formasi/mahkamah-agung.md#tahapan--bobot-nilai). Bobot instansi lain belum tercatat.
+
+## Memakai nilai SKD tahun 2024
+
+Sumber: Pengumuman MA 34/SEK/PENG.KP1.1.2/XI/2026, Bab VI butir 3. Pelamar 2026 boleh memakai nilai SKD seleksi TA 2024 bila:
+
+- melamar di SSCASN dengan **NIK yang sama** seperti saat seleksi TA 2024;
+- melamar pada **jenjang pendidikan yang sama** dengan yang dipakai di TA 2024;
+- jabatan/instansi boleh sama atau berbeda;
+- nilainya memenuhi **nilai ambang batas SKD TA 2026** sesuai jenis formasi yang dilamar;
+- lulus seleksi administrasi TA 2026.
+
+Yang memilih nilai 2024 **tidak bisa ikut SKD 2026**; yang ikut SKD 2026 memakai nilai 2026.
+
 ## Skema soal & penilaian
 
 | Subtes | Jumlah soal | Nilai benar | Nilai salah/kosong | Nilai maksimal |
