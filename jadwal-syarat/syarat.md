@@ -1,6 +1,6 @@
 # Syarat Pendaftaran CPNS 2026
 
-> Diperbarui: 2026-11-28 · Sumber: Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), butir C.1; Pengumuman Kementerian HAM Nomor SEK-1143.KP.02.01 Tahun 2026 (27 November 2026), Bab IV, V, VII; Pengumuman Kementerian Hukum Nomor SEK.2-KP.02.01-326 (27 November 2026), Bab IV–V; **Kepmen PANRB Nomor 674 Tahun 2026** (20 November 2026), Lampiran I huruf C–E; Pengumuman Mahkamah Agung Nomor 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026), Bab IV–V — ketentuan nasional, diambil 2026-11-28
+> Diperbarui: 2026-11-28 · Sumber: Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), butir C.1; Pengumuman Kementerian HAM Nomor SEK-1143.KP.02.01 Tahun 2026 (27 November 2026), Bab IV, V, VII; Pengumuman Kementerian Hukum Nomor SEK.2-KP.02.01-326 (27 November 2026), Bab IV–V; **Kepmen PANRB Nomor 674 Tahun 2026** (20 November 2026), Lampiran I huruf C–E — ketentuan nasional; Pengumuman Mahkamah Agung Nomor 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026), Bab IV–V · diambil 2026-11-28
 
 Daftar di bawah dikutip dari pengumuman BPK; pengumuman Kementerian HAM memuat syarat umum yang sama isinya. Pengumuman Kementerian Hukum juga mirip, dengan beberapa perbedaan yang ditandai di bawah. Sebagian besar adalah syarat umum CPNS, tetapi beberapa instansi bisa menambah syarat sendiri (misalnya IPK minimal). Syarat khusus per instansi ada di file masing-masing di [`../formasi/`](../formasi/).
 
