@@ -1,6 +1,6 @@
 # Syarat Pendaftaran CPNS 2026
 
-> Diperbarui: 2026-11-28 · Sumber: Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), butir C.1; Pengumuman Kementerian HAM Nomor SEK-1143.KP.02.01 Tahun 2026 (27 November 2026), Bab IV, V, VII; Pengumuman Kementerian Hukum Nomor SEK.2-KP.02.01-326 (27 November 2026), Bab IV–V; **Kepmen PANRB Nomor 674 Tahun 2026** (20 November 2026), Lampiran I huruf C–E — ketentuan nasional; Pengumuman Mahkamah Agung Nomor 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026), Bab IV–V · diambil 2026-11-28
+> Diperbarui: 2026-11-28 · Sumber: Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), butir C.1; Pengumuman Kementerian HAM Nomor SEK-1143.KP.02.01 Tahun 2026 (27 November 2026), Bab IV, V, VII; Pengumuman Kementerian Hukum Nomor SEK.2-KP.02.01-326 (27 November 2026), Bab IV–V; **Kepmen PANRB Nomor 674 Tahun 2026** (20 November 2026), Lampiran I huruf C–E — ketentuan nasional; Pengumuman Mahkamah Agung Nomor 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026), Bab IV–V; Pengumuman Kementerian Koperasi Nomor 12/Pum/SM.KOP/2026 (26 November 2026), huruf D–F · diambil 2026-11-28
 
 Daftar di bawah dikutip dari pengumuman BPK; pengumuman Kementerian HAM memuat syarat umum yang sama isinya. Pengumuman Kementerian Hukum juga mirip, dengan beberapa perbedaan yang ditandai di bawah. Sebagian besar adalah syarat umum CPNS, tetapi beberapa instansi bisa menambah syarat sendiri (misalnya IPK minimal). Syarat khusus per instansi ada di file masing-masing di [`../formasi/`](../formasi/).
 
@@ -21,7 +21,7 @@ Daftar di bawah dikutip dari pengumuman BPK; pengumuman Kementerian HAM memuat s
 - Bersedia ditempatkan di seluruh wilayah NKRI (Kepmen 674/2026: "atau negara lain yang ditentukan oleh Instansi Pemerintah").
 - Memiliki sertifikasi keahlian yang masih berlaku dari lembaga profesi berwenang, untuk jabatan yang mempersyaratkannya (Kepmen 674/2026).
 - Syarat lain sesuai kebutuhan jabatan dapat ditetapkan Pejabat Pembina Kepegawaian (Kepmen 674/2026) — ini dasar instansi menambah syarat sendiri, mis. batas usia per jenjang di Kementerian Hukum atau IPK minimal.
-- Lulusan dalam negeri: ijazah dari perguruan tinggi dan/atau prodi terakreditasi BAN-PT/LAM pada saat kelulusan. IPK minimal berbeda per instansi: BPK **3,00**, Kementerian HAM **2,75**, Kementerian Hukum **2,75** (termasuk D-III).
+- Lulusan dalam negeri: ijazah dari perguruan tinggi dan/atau prodi terakreditasi BAN-PT/LAM pada saat kelulusan. IPK minimal berbeda per instansi: BPK **3,00**, Kementerian HAM **2,75**, Kementerian Hukum **2,75** (termasuk D-III), Kementerian Koperasi **2,75** (S-1, D-IV, D-III).
 - Lulusan luar negeri: dokumen penyetaraan dari kementerian bidang pendidikan tinggi, sains, dan teknologi dan/atau kementerian agama.
 - Hanya boleh mendaftar pada 1 jabatan di 1 instansi. Akun SSCASN hanya bisa dibuat 1 kali (Kementerian HAM); memakai 2 NIK = gugur.
 - Ijazah asli, surat keterangan sehat, dan surat bebas NAPZA diunggah saat pengisian DRH setelah lulus akhir (Kementerian HAM).
@@ -71,6 +71,11 @@ Rincian lengkap di file instansi masing-masing.
   - SLTA: tinggi badan pria 165 cm / wanita 158 cm, belum menikah.
   - SKL/ijazah sementara tidak diterima.
 
+- **Kementerian Koperasi** (Pengumuman 12/Pum/SM.KOP/2026, 26 November 2026) → [`kementerian-koperasi.md`](../formasi/kementerian-koperasi.md)
+  - IPK ≥ 2,75; wajib ijazah (SKL tidak diterima).
+  - CPNS tidak boleh mengundurkan diri/pindah instansi sebelum masa kerja 5 tahun; peserta lulus yang mengundurkan diri tidak boleh mendaftar CPNS periode berikutnya.
+  - Formasi disabilitas tidak untuk disabilitas sensorik netra/rungu/wicara, mental, intelektual, dan ganda.
+
 ## Dokumen yang diunggah
 
 Rincian dokumen BPK ada di Lampiran 4 pengumumannya, yang belum masuk ke repo. Di bawah ini dokumen menurut **pengumuman Kementerian HAM** (Bab VII) — instansi lain bisa berbeda. Daftar dokumen **Mahkamah Agung** (tanpa format/ukuran file) ada di [`mahkamah-agung.md`](../formasi/mahkamah-agung.md#dokumen-yang-diunggah-sscasn).
@@ -92,6 +97,8 @@ Dokumen **Kementerian Hukum** (Bab V) pada dasarnya sama, dengan perbedaan berik
 - Disabilitas: surat dokter dari RS Pemerintah atau RS TNI/Polri (bukan Puskesmas); video diunggah ke YouTube dan tautannya diisi di SSCASN. Hanya disabilitas fisik.
 - Orang Asli Papua: surat keterangan dari lurah/kepala desa/kepala suku/Ketua MRP + akta kelahiran/surat keterangan lahir Disdukcapil.
 
+Dokumen **Kementerian Koperasi** (huruf F) — rincian di [`../formasi/kementerian-koperasi.md`](../formasi/kementerian-koperasi.md#dokumen-yang-diunggah-sscasn): surat lamaran format Lampiran II (ditujukan ke Menteri Koperasi, diketik, tanda tangan pena tinta hitam, meterai/e-meterai Rp10.000), KTP-el atau Surat Keterangan Kependudukan Dukcapil, serta ijazah dan transkrip asli; semua scan berwarna dari dokumen asli.
+
 ## Link resmi
 
 - SSCASN: https://sscasn.bkn.go.id
@@ -101,6 +108,7 @@ Dokumen **Kementerian Hukum** (Bab V) pada dasarnya sama, dengan perbedaan berik
 - Kementerian HAM: https://kemenham.go.id
 - Mahkamah Agung: https://www.mahkamahagung.go.id · https://rekrutmen.mahkamahagung.go.id/cpns2026
 - Kementerian Hukum: https://casn.kemenkum.go.id · helpdesk https://layanan-casn.kemenkum.go.id
+- Kementerian Koperasi: https://kop.go.id · Call Center 1500 587 · info@kop.go.id
 - Cek akreditasi BAN-PT: https://service.banpt.or.id/bianglala/bianglala.php
 - Buku petunjuk SSCASN: https://sscasn.bkn.go.id/buku-petunjuk/
 
@@ -111,3 +119,4 @@ Dokumen **Kementerian Hukum** (Bab V) pada dasarnya sama, dengan perbedaan berik
 - 2026-11-28 — Ditambah perbedaan syarat dari Pengumuman Kementerian Hukum SEK.2-KP.02.01-326: batas usia per jenjang, larangan kontrak kerja/ikatan dinas, IPK 2,75 (termasuk D-III), catatan dokumen unggah, dan link. Syarat lama tidak diubah.
 - 2026-11-28 — Ditambah ketentuan nasional dari Kepmen PANRB 674/2026: pengecualian usia 40 tahun, sertifikasi keahlian, dasar syarat tambahan instansi, tabel kebutuhan khusus (cumlaude, disabilitas, diaspora, Papua, olahragawan), dan syarat JF Guru. Syarat lama tidak diubah; batas usia per jenjang Kemenkum tidak bertentangan karena Kepmen mengizinkan syarat tambahan dari PPK.
 - 2026-11-28 — Ditambah ringkasan syarat khusus Mahkamah Agung (Pengumuman 34/SEK/PENG.KP1.1.2/XI/2026) dan link MA. Syarat lama tidak diubah.
+- 2026-11-28 — Ditambah IPK minimal, ringkasan syarat khusus, catatan dokumen unggah, dan link Kementerian Koperasi (Pengumuman 12/Pum/SM.KOP/2026). Syarat lama tidak diubah.

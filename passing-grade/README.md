@@ -26,7 +26,7 @@ Pengumuman BPK, Kementerian HAM, dan Kementerian Hukum mengutip angka yang sama 
 
 ## Bobot SKD dan SKB
 
-Menurut Pengumuman Mahkamah Agung 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026): **SKD 40%, SKB 60%**; kelulusan akhir = integrasi keduanya oleh Panitia Seleksi Nasional. Komposisi SKB per jabatan MA ada di [`mahkamah-agung.md`](../formasi/mahkamah-agung.md#tahapan--bobot-nilai). Kementerian Hukum dan BPK juga memakai SKD 40% (lihat catatan di bagian skema penilaian).
+Menurut Pengumuman Mahkamah Agung 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026): **SKD 40%, SKB 60%**; kelulusan akhir = integrasi keduanya oleh Panitia Seleksi Nasional. Komposisi SKB per jabatan MA ada di [`mahkamah-agung.md`](../formasi/mahkamah-agung.md#tahapan--bobot-nilai). Kementerian Hukum dan BPK juga memakai SKD 40% (lihat catatan di bagian skema penilaian). Pengumuman Kementerian Koperasi 12/Pum/SM.KOP/2026 (26 November 2026, huruf I) juga menetapkan **SKD 40% dan SKB 60%**, serta memberlakukan tambahan 10% nilai maksimal SKB bagi peserta KDKMP/KNMP dengan TPK ≥ 120.
 
 ## Memakai nilai SKD 2024 (Kepmen huruf F.6–F.7)
 
@@ -96,3 +96,4 @@ Kebutuhan khusus **disabilitas** dan **putra/putri Papua** hanya bisa diisi pela
 - 2026-11-28 — Ditambah baris Cumlaude (TIU 85, kumulatif 311) dan aturan pemakaian nilai SKD 2024 dari pengumuman Kementerian HAM SEK-1143.KP.02.01/2026. Angka lama tidak berubah.
 - 2026-11-28 — Diisi skema soal & penilaian SKD dari Pengumuman Kementerian Hukum SEK.2-KP.02.01-326; ambang batas di pengumuman itu cocok dengan yang sudah ada.
 - 2026-11-28 — Sumber utama diganti ke teks Kepmen PANRB 674/2026. Semua angka lama **cocok** dengan Kepmen. Ditambah: baris Diaspora (TIU 85, kumulatif 311) dan Olahragawan berprestasi; durasi 130 menit untuk disabilitas netra; rincian materi TIU; skema SKB nasional (90/120 menit, 80/100 soal, tambahan 10% KDKMP/KNMP); aturan pengisian kebutuhan yang belum terpenuhi. Dicatat bahwa kumulatif 311 untuk Umum tidak tertulis di Kepmen (berasal dari pengumuman BPK).
+- 2026-11-28 — Ditambah bobot SKD 40% / SKB 60% menurut Pengumuman Kementerian Koperasi 12/Pum/SM.KOP/2026; cocok dengan data yang sudah ada. Tidak ada angka yang ditimpa.

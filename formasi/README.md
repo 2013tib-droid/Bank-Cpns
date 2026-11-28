@@ -8,6 +8,7 @@ misalnya `kementerian-keuangan.md`, `pemprov-jawa-barat.md`.
 | Instansi | Jenis | Total formasi | File |
 |---|---|---|---|
 | Badan Pemeriksa Keuangan (BPK) | Lembaga | 952 | [`bpk.md`](bpk.md) |
+| Kementerian Koperasi (Kemenkop) | Kementerian | 986 (936 Umum · 10 Cumlaude · 20 Disabilitas · 20 Putra/Putri Papua) | [`kementerian-koperasi.md`](kementerian-koperasi.md) |
 | Kementerian Hak Asasi Manusia RI | Kementerian | 1.000 | [`kementerian-ham.md`](kementerian-ham.md) |
 | Kementerian Hukum RI | Kementerian | 1.297 | [`kementerian-hukum.md`](kementerian-hukum.md) |
 | Kejaksaan Agung RI | Lembaga | ≥ 1.660 (data parsial: Tenaga Kesehatan 280 + Tenaga Teknis 1.380; total belum diketahui) | [`kejaksaan-agung.md`](kejaksaan-agung.md) |
