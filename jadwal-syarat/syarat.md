@@ -1,16 +1,16 @@
 # Syarat Pendaftaran CPNS 2026
 
-> Diperbarui: 2026-11-28 · Sumber: Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), butir C.1; Pengumuman Kementerian HAM Nomor SEK-1143.KP.02.01 Tahun 2026 (27 November 2026), Bab IV, V, VII
+> Diperbarui: 2026-11-28 · Sumber: Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), butir C.1; Pengumuman Kementerian HAM Nomor SEK-1143.KP.02.01 Tahun 2026 (27 November 2026), Bab IV, V, VII; Pengumuman Kementerian Hukum Nomor SEK.2-KP.02.01-326 (27 November 2026), Bab IV–V
 
-Daftar di bawah dikutip dari pengumuman BPK; pengumuman Kementerian HAM memuat syarat umum yang sama isinya. Sebagian besar adalah syarat umum CPNS, tetapi beberapa instansi bisa menambah syarat sendiri (misalnya IPK minimal). Syarat khusus per instansi ada di file masing-masing di [`../formasi/`](../formasi/).
+Daftar di bawah dikutip dari pengumuman BPK; pengumuman Kementerian HAM memuat syarat umum yang sama isinya. Pengumuman Kementerian Hukum juga mirip, dengan beberapa perbedaan yang ditandai di bawah. Sebagian besar adalah syarat umum CPNS, tetapi beberapa instansi bisa menambah syarat sendiri (misalnya IPK minimal). Syarat khusus per instansi ada di file masing-masing di [`../formasi/`](../formasi/).
 
 ## Syarat umum
 
 - Warga Negara Indonesia; bertakwa kepada Tuhan Yang Maha Esa; setia dan taat kepada Pancasila, UUD 1945, dan NKRI.
-- Usia minimal 18 tahun dan maksimal 35 tahun 0 bulan 0 hari saat mendaftar di SSCASN, berdasarkan tanggal lahir di ijazah.
+- Usia minimal 18 tahun dan maksimal 35 tahun 0 bulan 0 hari saat mendaftar di SSCASN, berdasarkan tanggal lahir di ijazah. **Kementerian Hukum membedakan per jenjang** (per 27 November 2026): S-2/S-1/D-IV 18–35 tahun, D-III 18–30 tahun, SLTA 18–28 tahun.
 - Tidak pernah dipidana penjara 2 tahun atau lebih berdasarkan putusan pengadilan berkekuatan hukum tetap.
 - Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri, atau tidak dengan hormat, sebagai PNS, PPPK, Prajurit TNI, Anggota Polri, atau pemberhentian setara sebagai pegawai swasta/BUMN/BUMD.
-- Tidak berkedudukan sebagai CPNS, PNS, Prajurit TNI, atau Anggota Polri.
+- Tidak berkedudukan sebagai CPNS, PNS, Prajurit TNI, atau Anggota Polri. Kementerian Hukum menambahkan: tidak sedang menjalani perjanjian/kontrak kerja/ikatan dinas dengan pihak mana pun.
 - Tidak pernah melakukan/terlibat pelanggaran seleksi dalam 3 tahun terakhir.
 - Tidak berstatus peserta lulus seleksi calon ASN yang sedang dalam proses pengusulan NIP.
 - Tidak sedang mengikuti seleksi pengadaan ASN lainnya.
@@ -19,7 +19,7 @@ Daftar di bawah dikutip dari pengumuman BPK; pengumuman Kementerian HAM memuat s
 - Sehat jasmani dan rohani sesuai persyaratan jabatan.
 - Tidak mengonsumsi/menggunakan NAPZA.
 - Bersedia ditempatkan di seluruh wilayah NKRI.
-- Lulusan dalam negeri: ijazah dari perguruan tinggi dan/atau prodi terakreditasi BAN-PT/LAM pada saat kelulusan. IPK minimal berbeda per instansi: BPK **3,00**, Kementerian HAM **2,75**.
+- Lulusan dalam negeri: ijazah dari perguruan tinggi dan/atau prodi terakreditasi BAN-PT/LAM pada saat kelulusan. IPK minimal berbeda per instansi: BPK **3,00**, Kementerian HAM **2,75**, Kementerian Hukum **2,75** (termasuk D-III).
 - Lulusan luar negeri: dokumen penyetaraan dari kementerian bidang pendidikan tinggi, sains, dan teknologi dan/atau kementerian agama.
 - Hanya boleh mendaftar pada 1 jabatan di 1 instansi. Akun SSCASN hanya bisa dibuat 1 kali (Kementerian HAM); memakai 2 NIK = gugur.
 - Ijazah asli, surat keterangan sehat, dan surat bebas NAPZA diunggah saat pengisian DRH setelah lulus akhir (Kementerian HAM).
@@ -44,6 +44,13 @@ Rincian dokumen BPK ada di Lampiran 4 pengumumannya, yang belum masuk ke repo. D
 | Transkrip/SKL berpredikat "dengan pujian" + bukti akreditasi A/Unggul | scan berwarna | tidak disebut | Kebutuhan cumlaude |
 | Akta kelahiran/surat keterangan lahir + surat keterangan kepala desa/kepala suku | scan berwarna | tidak disebut | Kebutuhan Putra/Putri Papua |
 
+Dokumen **Kementerian Hukum** (Bab V) pada dasarnya sama, dengan perbedaan berikut — rincian di [`../formasi/kementerian-hukum.md`](../formasi/kementerian-hukum.md):
+
+- Surat lamaran + surat pernyataan digabung 1 file, ditandatangani pena tinta hitam + meterai Rp10.000; ijazah + transkrip digabung 1 file. Semua scan berwarna dari dokumen asli.
+- Cumlaude yang lulus mulai 28 Agustus 2025 wajib menambah dokumen kriteria predikat kelulusan dari PT (Permendiktisaintek 39/2025); dokumen akreditasi A/Unggul tidak digabung dengan ijazah/transkrip.
+- Disabilitas: surat dokter dari RS Pemerintah atau RS TNI/Polri (bukan Puskesmas); video diunggah ke YouTube dan tautannya diisi di SSCASN. Hanya disabilitas fisik.
+- Orang Asli Papua: surat keterangan dari lurah/kepala desa/kepala suku/Ketua MRP + akta kelahiran/surat keterangan lahir Disdukcapil.
+
 ## Link resmi
 
 - SSCASN: https://sscasn.bkn.go.id
@@ -51,8 +58,12 @@ Rincian dokumen BPK ada di Lampiran 4 pengumumannya, yang belum masuk ke repo. D
 - Pendaftaran: https://daftar-sscasn.bkn.go.id
 - BPK: https://rekrutmen-asn.bpk.go.id
 - Kementerian HAM: https://kemenham.go.id
+- Kementerian Hukum: https://casn.kemenkum.go.id · helpdesk https://layanan-casn.kemenkum.go.id
+- Cek akreditasi BAN-PT: https://service.banpt.or.id/bianglala/bianglala.php
+- Buku petunjuk SSCASN: https://sscasn.bkn.go.id/buku-petunjuk/
 
 ## Riwayat perubahan
 
 - 2026-11-28 — Data awal dari pengumuman BPK.
 - 2026-11-28 — Ditambah IPK minimal KemenHAM (2,75), tabel dokumen unggah dari pengumuman Kementerian HAM SEK-1143.KP.02.01/2026, dan link pendaftaran.
+- 2026-11-28 — Ditambah perbedaan syarat dari Pengumuman Kementerian Hukum SEK.2-KP.02.01-326: batas usia per jenjang, larangan kontrak kerja/ikatan dinas, IPK 2,75 (termasuk D-III), catatan dokumen unggah, dan link. Syarat lama tidak diubah.

@@ -9,6 +9,7 @@ misalnya `kementerian-keuangan.md`, `pemprov-jawa-barat.md`.
 |---|---|---|---|
 | Badan Pemeriksa Keuangan (BPK) | Lembaga | 952 | [`bpk.md`](bpk.md) |
 | Kementerian Hak Asasi Manusia RI | Kementerian | 1.000 | [`kementerian-ham.md`](kementerian-ham.md) |
+| Kementerian Hukum RI | Kementerian | 1.297 | [`kementerian-hukum.md`](kementerian-hukum.md) |
 | Kejaksaan Agung RI | Lembaga | ≥ 1.660 (data parsial: Tenaga Kesehatan 280 + Tenaga Teknis 1.380; total belum diketahui) | [`kejaksaan-agung.md`](kejaksaan-agung.md) |
 
 ## Template file instansi
