@@ -1,6 +1,6 @@
 # Syarat Pendaftaran CPNS 2026
 
-> Diperbarui: 2026-11-30 · Sumber: Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), butir C.1; Pengumuman Kementerian HAM Nomor SEK-1143.KP.02.01 Tahun 2026 (27 November 2026), Bab IV, V, VII; Pengumuman Kementerian Hukum Nomor SEK.2-KP.02.01-326 (27 November 2026), Bab IV–V; **Kepmen PANRB Nomor 674 Tahun 2026** (20 November 2026), Lampiran I huruf C–E — ketentuan nasional; Pengumuman Mahkamah Agung Nomor 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026), Bab IV–V · diambil 2026-11-28; Pengumuman Kejaksaan Agung Nomor PENG-1/C/Cp.2/11/2026 (November 2026), Bab IV–VI · diambil 2026-11-30
+> Diperbarui: 2026-11-30 · Sumber: Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), butir C.1; Pengumuman Kementerian HAM Nomor SEK-1143.KP.02.01 Tahun 2026 (27 November 2026), Bab IV, V, VII; Pengumuman Kementerian Hukum Nomor SEK.2-KP.02.01-326 (27 November 2026), Bab IV–V; **Kepmen PANRB Nomor 674 Tahun 2026** (20 November 2026), Lampiran I huruf C–E — ketentuan nasional; Pengumuman Mahkamah Agung Nomor 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026), Bab IV–V · diambil 2026-11-28; Pengumuman Kejaksaan Agung Nomor PENG-1/C/Cp.2/11/2026 (November 2026), Bab IV–VI · diambil 2026-11-30; Pengumuman Kementerian Kehutanan Nomor PG.2/MENHUT-SETJEN/ROSDM/PEG.02/11/2026 (27 November 2026), Bab II, IV–V · diambil 2026-11-30
 
 Daftar di bawah dikutip dari pengumuman BPK; pengumuman Kementerian HAM memuat syarat umum yang sama isinya. Pengumuman Kementerian Hukum juga mirip, dengan beberapa perbedaan yang ditandai di bawah. Sebagian besar adalah syarat umum CPNS, tetapi beberapa instansi bisa menambah syarat sendiri (misalnya IPK minimal). Syarat khusus per instansi ada di file masing-masing di [`../formasi/`](../formasi/).
 
@@ -21,7 +21,7 @@ Daftar di bawah dikutip dari pengumuman BPK; pengumuman Kementerian HAM memuat s
 - Bersedia ditempatkan di seluruh wilayah NKRI (Kepmen 674/2026: "atau negara lain yang ditentukan oleh Instansi Pemerintah").
 - Memiliki sertifikasi keahlian yang masih berlaku dari lembaga profesi berwenang, untuk jabatan yang mempersyaratkannya (Kepmen 674/2026).
 - Syarat lain sesuai kebutuhan jabatan dapat ditetapkan Pejabat Pembina Kepegawaian (Kepmen 674/2026) — ini dasar instansi menambah syarat sendiri, mis. batas usia per jenjang di Kementerian Hukum atau IPK minimal.
-- Lulusan dalam negeri: ijazah dari perguruan tinggi dan/atau prodi terakreditasi BAN-PT/LAM pada saat kelulusan. IPK minimal berbeda per instansi: BPK **3,00**, Kementerian HAM **2,75**, Kementerian Hukum **2,75** (termasuk D-III), Kejaksaan **3,00** (Umum) / **2,75** (Disabilitas, Papua).
+- Lulusan dalam negeri: ijazah dari perguruan tinggi dan/atau prodi terakreditasi BAN-PT/LAM pada saat kelulusan. IPK minimal berbeda per instansi: BPK **3,00**, Kementerian HAM **2,75**, Kementerian Hukum **2,75** (termasuk D-III), Kejaksaan **3,00** (Umum) / **2,75** (Disabilitas, Papua), Kementerian Kehutanan **3,00** (D-III, S-1) / **3,25** (S-2) / rata-rata ijazah SLTA **7,00**.
 - Lulusan luar negeri: dokumen penyetaraan dari kementerian bidang pendidikan tinggi, sains, dan teknologi dan/atau kementerian agama.
 - Hanya boleh mendaftar pada 1 jabatan di 1 instansi. Akun SSCASN hanya bisa dibuat 1 kali (Kementerian HAM); memakai 2 NIK = gugur.
 - Ijazah asli, surat keterangan sehat, dan surat bebas NAPZA diunggah saat pengisian DRH setelah lulus akhir (Kementerian HAM).
@@ -77,6 +77,11 @@ Rincian lengkap di file instansi masing-masing.
   - BMI 18,5–25 (Jaksa) / 18,5–28 (lainnya); tinggi badan putra 160 cm / putri 155 cm; tidak buta warna, tidak bertato (putra juga tidak bertindik). Tidak berlaku untuk formasi disabilitas.
   - Sertifikat TOEFL/IELTS/TOEIC wajib saat daftar (mis. TOEFL PBT 450 untuk S-1/D-IV/Profesi, 400 untuk D-III).
   - Jaksa: belum pernah menikah sampai diangkat PNS. Tenaga kesehatan: STR berlaku, bukan internsip. Tidak boleh pindah 5 tahun.
+- **Kementerian Kehutanan** (Pengumuman PG.2/MENHUT-SETJEN/ROSDM/PEG.02/11/2026) → [`kementerian-kehutanan.md`](../formasi/kementerian-kehutanan.md)
+  - IPK ≥ 3,00 (D-III, S-1), ≥ 3,25 (S-2); SLTA rata-rata ijazah ≥ 7,00 (bukan nilai UN).
+  - Polisi Kehutanan & Manggala Agni: tinggi badan 165/160 cm (Ahli Pertama, Terampil) atau 162/158 cm (Pemula), IMT ideal; tidak hamil saat seleksi. Manggala Agni juga tidak buta warna dan tidak berkacamata.
+  - Disabilitas hanya daksa dan/atau sensorik rungu, dan tidak bisa melamar jabatan bidang kehutanan.
+  - Sertifikat kompetensi/pelatihan/magang bidang kehutanan memberi tambahan 10% nilai SKB untuk jabatan kehutanan.
 
 ## Dokumen yang diunggah
 
@@ -108,6 +113,7 @@ Dokumen **Kementerian Hukum** (Bab V) pada dasarnya sama, dengan perbedaan berik
 - Kementerian HAM: https://kemenham.go.id
 - Mahkamah Agung: https://www.mahkamahagung.go.id · https://rekrutmen.mahkamahagung.go.id/cpns2026
 - Kejaksaan Agung: https://biropeg.kejaksaan.go.id · https://rekrutmen.kejaksaan.go.id · Instagram @biropegkejaksaan
+- Kementerian Kehutanan: http://casn.kehutanan.go.id
 - Kementerian Hukum: https://casn.kemenkum.go.id · helpdesk https://layanan-casn.kemenkum.go.id
 - Cek akreditasi BAN-PT: https://service.banpt.or.id/bianglala/bianglala.php
 - Buku petunjuk SSCASN: https://sscasn.bkn.go.id/buku-petunjuk/
@@ -120,3 +126,4 @@ Dokumen **Kementerian Hukum** (Bab V) pada dasarnya sama, dengan perbedaan berik
 - 2026-11-28 — Ditambah ketentuan nasional dari Kepmen PANRB 674/2026: pengecualian usia 40 tahun, sertifikasi keahlian, dasar syarat tambahan instansi, tabel kebutuhan khusus (cumlaude, disabilitas, diaspora, Papua, olahragawan), dan syarat JF Guru. Syarat lama tidak diubah; batas usia per jenjang Kemenkum tidak bertentangan karena Kepmen mengizinkan syarat tambahan dari PPK.
 - 2026-11-28 — Ditambah ringkasan syarat khusus Mahkamah Agung (Pengumuman 34/SEK/PENG.KP1.1.2/XI/2026) dan link MA. Syarat lama tidak diubah.
 - 2026-11-30 — Ditambah ringkasan syarat khusus Kejaksaan Agung (Pengumuman PENG-1/C/Cp.2/11/2026), IPK Kejaksaan, dan link Kejaksaan. Syarat lama tidak diubah.
+- 2026-11-30 — Ditambah ringkasan syarat khusus Kementerian Kehutanan (Pengumuman PG.2/MENHUT-SETJEN/ROSDM/PEG.02/11/2026), nilai minimum ijazahnya, dan link. Syarat lama tidak diubah.
