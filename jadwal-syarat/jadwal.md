@@ -1,10 +1,12 @@
 # Jadwal Seleksi CPNS 2026
 
-> Diperbarui: 2026-11-28
+> Diperbarui: 2026-11-30
 
 Sumber: Surat Kepala BKN Nomor 7758/B-KS.04.01/SD/K/2026 tanggal 24 November 2026 (**tentatif**), sebagaimana dikutip dalam Pengumuman Sekjen BPK Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026). Surat BKN-nya sendiri belum ada di repo. Jadwal yang sama (dengan rincian tahapan lebih lengkap) juga tercantum di Pengumuman Ketua Panitia Seleksi Instansi Kementerian HAM Nomor SEK-1143.KP.02.01 Tahun 2026 (27 November 2026), Bab X. Pengumuman Kementerian Hukum Nomor SEK.2-KP.02.01-326 (27 November 2026), Bab VIII, memuat jadwal yang sama.
 
 Pengumuman Mahkamah Agung Nomor 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026), Bab IX, juga memuat jadwal yang sama, kecuali awal seleksi administrasi (lihat catatan).
+
+Pengumuman Kejaksaan Agung Nomor PENG-1/C/Cp.2/11/2026 (November 2026), Bab IX, mengutip surat BKN yang sama; semua tanggalnya cocok dengan tabel di bawah (pengumuman seleksi 25 Nov – 9 Des 2026, seleksi administrasi mulai 27 Nov 2026, pengumuman hasil akhir setelah sanggah 29 Apr – 2 Mei 2027).
 
 | Tahapan | Tanggal | Sumber | Status |
 |---|---|---|---|
@@ -52,3 +54,4 @@ Catatan: jadwal dapat berubah sewaktu-waktu; pantau https://sscasn.bkn.go.id/ da
 - 2026-11-28 — Ditambah rincian tahapan dari Pengumuman Kementerian HAM SEK-1143.KP.02.01/2026 (Bab X). Tanggal yang sudah ada cocok, kecuali pengumuman hasil akhir setelah sanggah (BPK 29 Apr – 2 Mei vs KemenHAM 29 – 30 Apr 2027); keduanya dicantumkan. Alamat pendaftaran diganti ke https://daftar-sscasn.bkn.go.id sesuai pengumuman KemenHAM.
 - 2026-11-28 — Dicocokkan dengan Pengumuman Kementerian Hukum SEK.2-KP.02.01-326 (Bab VIII): semua tanggal sama dengan yang sudah ada; untuk pengumuman hasil akhir setelah sanggah, Kemenkum sama dengan BPK (29 Apr – 2 Mei 2027). Tidak ada angka yang ditimpa.
 - 2026-11-28 — Dicocokkan dengan Bab IX Pengumuman MA 34/SEK/PENG.KP1.1.2/XI/2026: tanggal sama dengan yang sudah ada, kecuali awal seleksi administrasi (MA 30 Nov vs KemenHAM 27 Nov 2026); keduanya dicantumkan. Ditambah baris pengumuman seleksi MA. Tidak ada angka yang ditimpa.
+- 2026-11-30 — Dicocokkan dengan Bab IX Pengumuman Kejaksaan PENG-1/C/Cp.2/11/2026: semua tanggal sama dengan yang sudah ada. Tidak ada angka yang ditimpa.

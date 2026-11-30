@@ -10,7 +10,7 @@ misalnya `kementerian-keuangan.md`, `pemprov-jawa-barat.md`.
 | Badan Pemeriksa Keuangan (BPK) | Lembaga | 952 | [`bpk.md`](bpk.md) |
 | Kementerian Hak Asasi Manusia RI | Kementerian | 1.000 | [`kementerian-ham.md`](kementerian-ham.md) |
 | Kementerian Hukum RI | Kementerian | 1.297 | [`kementerian-hukum.md`](kementerian-hukum.md) |
-| Kejaksaan Agung RI | Lembaga | ≥ 1.660 (data parsial: Tenaga Kesehatan 280 + Tenaga Teknis 1.380; total belum diketahui) | [`kejaksaan-agung.md`](kejaksaan-agung.md) |
+| Kejaksaan Agung RI | Lembaga | 1.660 (1.510 Umum · 86 Cum laude · 34 Disabilitas · 30 Putra/Putri Papua) | [`kejaksaan-agung.md`](kejaksaan-agung.md) |
 | Kementerian Keuangan (Kemenkeu) | Kementerian | 1.915 | [`kementerian-keuangan.md`](kementerian-keuangan.md) |
 | Mahkamah Agung RI | Lembaga | 4.430 (4.321 Umum · 89 Disabilitas · 20 Putra/Putri Papua) | [`mahkamah-agung.md`](mahkamah-agung.md) |
 

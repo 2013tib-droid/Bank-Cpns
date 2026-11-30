@@ -1,43 +1,173 @@
 # Kejaksaan Agung Republik Indonesia
 
 - **Jenis:** Lembaga
-- **Total formasi:** **belum diketahui**. Yang terbaca dari bahan hanya subtotal per kelompok: **B. Tenaga Kesehatan 280** dan **C. Tenaga Teknis 1.380** (jadi minimal 1.660). Baris total keseluruhan dan kelompok lain (kalau ada) tidak ada di halaman yang diterima.
-- **Jenjang:** Profesi (Apoteker, Psikolog, Dokter Subspesialis), S-1/D-IV, D-III (dari baris yang terbaca)
-- **Sumber:** Keputusan Menteri PANRB Nomor 638 Tahun 2026 tentang Penetapan Kebutuhan Pegawai Negeri Sipil di Lingkungan Kejaksaan Agung Republik Indonesia Tahun Anggaran 2026, ditetapkan di Jakarta 11 November 2026, ditandatangani Menteri PANRB Rini Widyantini (file `formasi_Kejaksaan_2026.pdf`, hasil pindaian)
+- **Total formasi:** **1.660** CPNS — 1.510 Umum · 86 Cum laude · 34 Disabilitas · 30 Putra/Putri Papua (Tenaga Teknis 1.380 + Tenaga Kesehatan 280)
+- **Jenjang:** Profesi (dokter, dokter gigi, dokter spesialis/subspesialis, apoteker, ners, fisikawan medik, psikolog klinis), S-1/D-IV, D-III
+- **Sumber:**
+  1. **Pengumuman Kejaksaan Agung Nomor PENG-1/C/Cp.2/11/2026** tentang Pelaksanaan Seleksi Pengadaan CPNS Kejaksaan Republik Indonesia Tahun Anggaran 2026, ditandatangani Jaksa Agung Muda Pembinaan selaku Ketua Panitia Seleksi Instansi, Jakarta, November 2026 (tanggal tidak terbaca jelas di teks hasil OCR: ".2t November 2026"). Bahan: file teks `KUALIFIKASI_KEJAKSAAN.txt` (hasil ekstraksi PDF, 23 halaman). Laman resmi: https://biropeg.kejaksaan.go.id/ · https://rekrutmen.kejaksaan.go.id/ · Instagram @biropegkejaksaan
+  2. Keputusan Menteri PANRB Nomor 638 Tahun 2026 tentang Penetapan Kebutuhan PNS di Lingkungan Kejaksaan Agung RI TA 2026, ditetapkan 11 November 2026 (file `formasi_Kejaksaan_2026.pdf`, hasil pindaian, **hanya sebagian halaman lampiran**) — dipakai untuk rincian lokasi per baris di bagian bawah.
 - **Dasar/rujukan di Kepmen:** Kepmen PANRB 613/2026 tentang Kebutuhan ASN secara Nasional TA 2026; Surat Jaksa Agung Nomor B-993/C/Cp.2/11/2026 (10 November 2026); Surat Menkeu S-191/MK.03/2026 (21 April 2026); Surat Kepala BKN 11832/B-BP.01.01/SD/K/2025 (31 Juli 2025)
-- **Diambil tanggal:** 2026-11-28
-- **Status:** resmi (penetapan kebutuhan oleh Menteri PANRB), **tetapi datanya parsial**. Ini **bukan** pengumuman seleksi dari Kejaksaan; jadwal, syarat khusus, dan jenis formasi (Umum/Cumlaude/Disabilitas, dll) belum ada.
+- **Diambil tanggal:** Kepmen 2026-11-28 · Pengumuman 2026-11-30
+- **Status:** resmi
 
-> ⚠️ **Data belum lengkap.** Lampiran Kepmen berjumlah **69 halaman**, tetapi PDF yang diterima hanya memuat halaman **1, 2, 8, 9, 10, dan 69**. Baris yang terekam di bawah = 94 dari sedikitnya 943 baris, dengan jumlah alokasi **175** dari sedikitnya 1.660.
+## Formasi per jabatan (Pengumuman PENG-1/C/Cp.2/11/2026, Bab I)
 
-## Ringkasan per kelompok
+### Tenaga Teknis — 1.380
 
-| Kode | Kelompok | Alokasi CPNS (resmi) | Baris terbaca | Alokasi dari baris terbaca |
-|---|---|---|---|---|
-| B | Tenaga Kesehatan | 280 | No. 1–37, 147–155 | 60 |
-| C | Tenaga Teknis | 1.380 | No. 1–47 | 114 |
-| ? | Baris terakhir lampiran (kelompoknya tidak terlihat) | – | No. 943 | 1 |
-| | **Jumlah** | **≥ 1.660** | | **175** |
+| No | Jabatan | Kualifikasi pendidikan | Umum | Cum laude | Disabilitas | Pa/Pi Papua | Jumlah |
+|---|---|---|---|---|---|---|---|
+| 1 | Jaksa Ahli Pertama | S-1 Hukum / S-1 Ilmu Hukum | 534 | 60 | 0 | 6 | **600** |
+| 2 | Sandiman Ahli Pertama | S-1 Ilmu Komputer / S-1 Informatika / S-1 Teknik Informatika / S-1 Teknologi Informasi / S-1 Sistem Informasi / S-1 Sistem Komputer / S-1 Teknik Komputer / D-IV Keamanan Sistem Informasi / D-IV Rekayasa Keamanan Siber / D-IV Rekayasa Kriptografi / D-IV Rekayasa Perangkat Keras Kriptografi / D-IV Teknik Komputer / D-IV Teknik Komputer dan Jaringan | 226 | 26 | 0 | 8 | **260** |
+| 3 | Pranata Komputer Terampil | D-III Teknik Informatika / D-III Sistem Informasi / D-III Teknologi Informasi / D-III Teknik Komputer | 470 | 0 | 34 | 16 | **520** |
+| | **Subtotal** | | 1.230 | 86 | 34 | 30 | **1.380** |
 
-Catatan tabel:
-- Lampiran dimulai langsung dari kode **B** (Tenaga Kesehatan) di halaman 1; tidak ada baris kode **A** di halaman yang diterima.
-- Baris No. 943 (Sandiman Ahli Pertama) ada di halaman 69 tanpa judul kelompok. Karena kelompok C hanya 1.380 dan nomornya berlanjut, kemungkinan masih kelompok C, tetapi **tidak bisa dipastikan** dari bahan.
+### Tenaga Kesehatan — 280
 
-## Ringkasan per jabatan (hanya dari baris terbaca)
+Semua formasi tenaga kesehatan berjenis **Umum** (cum laude, disabilitas, dan Papua = 0).
 
-| Jabatan | Kualifikasi pendidikan | Alokasi terbaca | Baris |
+| No | Jabatan | Kualifikasi pendidikan | Jumlah (Umum) |
 |---|---|---|---|
-| Apoteker Ahli Pertama | Profesi Apoteker | 26 | B.1–16 |
-| Asisten Apoteker Terampil | D-III Farmasi | 22 | B.17–35 |
-| Dokter Ahli Muda – Dokter Subspesialis Neurologi-Neurovaskular, Neurointervensi, Imaging, Otologi, Oftalmologi | Dokter Subspesialis Neurologi-Neurovaskular, Neurointervensi, Imaging, Otologi, Oftalmologi | 2 (bisa lebih; baris B.38–146 tidak ada) | B.36–37 |
-| Psikolog Klinis Ahli Pertama | Profesi Psikologi (minat Psikologi Klinis) | 3 (bisa lebih) | B.147–148 |
-| Terapis Gigi dan Mulut Terampil | D-III Keperawatan Gigi / D-III Kesehatan Gigi / D-III Kesehatan Gigi dan Mulut / D-III Terapis Gigi dan Mulut | 7 | B.149–155 |
-| Jaksa Ahli Pertama | S-1 Ilmu Hukum / S-1 Hukum | 114 (bisa lebih; baris C.48 dst. tidak ada) | C.1–47 |
-| Sandiman Ahli Pertama | S-1 Ilmu Komputer / S-1 Informatika / S-1 Teknik Informatika / S-1 Teknologi Informasi / S-1 Sistem Informasi / S-1 Sistem Komputer / S-1 Teknik Komputer / D-IV Keamanan Sistem Informasi / D-IV Rekayasa Keamanan Siber / D-IV Rekayasa Kriptografi / D-IV Rekayasa Perangkat Keras Kriptografi / D-IV Teknik Komputer / D-IV Teknik Komputer dan Jaringan | 1 (bisa lebih) | No. 943 |
+| 1 | Dokter Ahli Pertama – Dokter (Umum) | Profesi Dokter | 74 |
+| 2 | Dokter Gigi Ahli Pertama – Dokter Gigi (Umum) | Profesi Dokter Gigi | 19 |
+| 3 | Dokter Ahli Pertama – Dokter Spesialis Anak | Profesi Dokter Spesialis Anak | 2 |
+| 4 | Dokter Ahli Pertama – Dokter Spesialis Bedah | Profesi Dokter Spesialis Bedah | 2 |
+| 5 | Dokter Ahli Pertama – Dokter Spesialis Kedokteran Fisik dan Rehabilitasi | Profesi Dokter Spesialis Kedokteran Fisik dan Rehabilitasi | 2 |
+| 6 | Dokter Ahli Pertama – Dokter Spesialis Kedokteran Forensik dan Medikolegal | Profesi Dokter Spesialis Kedokteran Forensik dan Medikolegal | 4 |
+| 7 | Dokter Ahli Pertama – Dokter Spesialis Kedokteran Jiwa atau Psikiatri | Profesi Dokter Spesialis Kedokteran Jiwa atau Psikiatri | 4 |
+| 8 | Dokter Ahli Pertama – Dokter Spesialis Obstetri dan Ginekologi | Profesi Dokter Spesialis Obstetri dan Ginekologi | 1 |
+| 9 | Dokter Ahli Pertama – Dokter Spesialis Orthopaedi dan Traumatologi | Profesi Dokter Spesialis Orthopaedi dan Traumatologi | 2 |
+| 10 | Dokter Ahli Pertama – Dokter Spesialis Patologi Klinik | Profesi Dokter Spesialis Patologi Klinik | 1 |
+| 11 | Dokter Ahli Pertama – Dokter Spesialis Radiologi | Profesi Dokter Spesialis Radiologi | 2 |
+| 12 | Dokter Ahli Pertama – Dokter Spesialis Urologi | Profesi Dokter Spesialis Urologi | 2 |
+| 13 | Dokter Ahli Muda – Dokter Subspesialis Neurologi-Neurovaskular, Neurointervensi, Imaging, Otologi, Oftalmologi | Dokter Subspesialis Neurologi-Neurovaskular, Neurointervensi, Imaging, Otologi, Oftalmologi | 2 |
+| 14 | Apoteker Ahli Pertama | Profesi Apoteker | 26 |
+| 15 | Perawat Ahli Pertama | Profesi Ners | 37 |
+| 16 | Fisikawan Medis Ahli Pertama | Profesi Fisikawan Medik | 1 |
+| 17 | Psikolog Klinis Ahli Pertama | Profesi Psikologi (Minat Psikologi Klinis) | 15 |
+| 18 | Asisten Apoteker Terampil | D-III Farmasi | 22 |
+| 19 | Perawat Terampil | D-III Keperawatan | 40 |
+| 20 | Pranata Laboratorium Kesehatan Terampil | D-III Analis Kesehatan / D-III Teknologi Laboratorium Medis / D-III Analis Farmasi / D-III Analis Farmasi dan Makanan | 15 |
+| 21 | Terapis Gigi dan Mulut Terampil | D-III Keperawatan Gigi / D-III Kesehatan Gigi / D-III Kesehatan Gigi dan Mulut / D-III Terapis Gigi dan Mulut | 7 |
+| | **Subtotal** | | **280** |
 
-Baris B.38–146 (lampiran hal. 3–7) dan sisa kelompok C (hal. 11–68) tidak ada di bahan, jadi jabatan lain yang mungkin ada di sana belum tercatat.
+**Total (Bab I):** Umum 1.510 · Cum laude 86 · Disabilitas 34 · Pa/Pi Papua 30 · **1.660**. Jumlah per baris sudah dicek dan cocok dengan total di pengumuman serta subtotal kelompok di Kepmen PANRB 638/2026 (Tenaga Kesehatan 280, Tenaga Teknis 1.380).
 
-## Formasi (rincian per baris lampiran)
+Jaksa Ahli Pertama dan Sandiman Ahli Pertama **tidak** dialokasikan untuk disabilitas karena karakteristik pekerjaannya (kesiapan fisik, mobilitas tinggi, waktu kerja tidak menentu; Bab II).
+
+## Wilayah penempatan (Bab III)
+
+- **Jaksa Ahli Pertama:** Kejaksaan Negeri Tipe A (seluruh Indonesia); Kejaksaan Negeri Tipe B di Jambi, Bengkulu, Sumatera Selatan, Lampung, Banten, D.I. Yogyakarta, Jawa Barat, Jawa Tengah, Jawa Timur, Kalimantan Selatan, dan Bali.
+- **Sandiman Ahli Pertama** dan **Pranata Komputer Terampil:** Kejaksaan Agung; Kejaksaan Tinggi Tipe A dan B; Kejaksaan Negeri Tipe A dan B.
+- **Tenaga Kesehatan:** Rumah Sakit Adhyaksa Tipe B dan C; Klinik Adhyaksa Pusat Kesehatan Yustisial; Klinik Adhyaksa Badan Pendidikan dan Pelatihan; Klinik Adhyaksa Kejaksaan Tinggi Tipe A dan B.
+
+Rincian per satuan kerja hanya ada (sebagian) di lampiran Kepmen 638/2026, lihat [bagian bawah](#rincian-lokasi-per-baris-lampiran-kepmen-6382026-parsial).
+
+## Syarat khusus Kejaksaan (Bab IV–V)
+
+Syarat umum CPNS ada di [`../jadwal-syarat/syarat.md`](../jadwal-syarat/syarat.md). Yang khusus/lebih ketat di Kejaksaan:
+
+### Batas usia maksimal (dihitung saat mendaftar di SSCASN)
+
+| Jabatan | Usia maks. |
+|---|---|
+| Jaksa Ahli Pertama | **24 tahun** |
+| Dokter Ahli Pertama – Dokter Spesialis; Dokter Ahli Muda – Dokter Subspesialis | 40 tahun |
+| Semua jabatan lain (Sandiman, Pranata Komputer, dokter/dokter gigi umum, apoteker, perawat, fisikawan medis, psikolog klinis, asisten apoteker, pranata lab, terapis gigi dan mulut) | 35 tahun |
+
+Usia minimal 18 tahun.
+
+### IPK dan akreditasi
+
+| Jenis formasi | IPK minimal | Akreditasi PT dan prodi saat lulus |
+|---|---|---|
+| Umum | 3,00 | minimal B / Sangat Baik |
+| Cum laude | – (status kelulusan cum laude) | A / Unggul |
+| Disabilitas | 2,75 | minimal B / Sangat Baik |
+| Putra/Putri Papua | 2,75 | terakreditasi |
+
+- Akreditasi dari BAN-PT / Pusat Pendidikan Tenaga Kesehatan / LAM-PTKes.
+- Lulusan luar negeri: ijazah + SK penyetaraan ijazah, transkrip + konversi IPK ke skala 4,00 dari kementerian pendidikan tinggi; cum laude luar negeri wajib surat kesetaraan predikat.
+- Punya lebih dari satu ijazah: wajib pakai ijazah sesuai jenjang yang dipersyaratkan; ijazah lebih tinggi **tidak** bisa menggantikan.
+
+### Postur dan kondisi fisik
+
+| Jenis formasi | BMI | Tinggi badan min. (putra / putri) |
+|---|---|---|
+| Umum, Cum laude, Papua — Jaksa Ahli Pertama | 18,5–25 | 160 cm / 155 cm |
+| Umum, Cum laude, Papua — Sandiman, Pranata Komputer, semua tenaga kesehatan | 18,5–28 | 160 cm / 155 cm |
+| Disabilitas (semua jabatan) | – | – |
+
+Kondisi fisik:
+- **Umum, Cum laude, Papua:** tidak buta warna (parsial maupun total), tidak cacat fisik, tidak cacat mental, tidak bertato; putra juga tidak bertindik.
+- **Disabilitas:** tidak bertato (putra juga tidak bertindik); keterbatasan fisik **derajat 1** (mampu beraktivitas dengan kesulitan, tanpa alat bantu) atau **derajat 2** (mampu beraktivitas dengan alat bantu).
+
+> Catatan: tabel kondisi fisik di teks hasil ekstraksi PDF tersusun acak antarkolom; pembagian putra/putri di atas adalah pembacaan terbaik. Cek ke dokumen asli bila ragu.
+
+### Sertifikat bahasa Inggris (masih berlaku, dari lembaga resmi) — semua jenis formasi
+
+| Jenjang | TOEFL iBT | TOEFL PBT (Prediction) | TOEFL CBT | IELTS | TOEIC |
+|---|---|---|---|---|---|
+| S-1 / D-IV / S-2 / Profesi | 45 | 450 | 131 | 5.0 | 440 |
+| D-III | 32 | 400 | 97 | 4.5 | 350 |
+
+### Lain-lain
+
+- **Jaksa Ahli Pertama:** belum pernah menikah dan bersedia tidak menikah sampai diangkat PNS.
+- **Tenaga kesehatan:** wajib STR yang masih berlaku (**bukan STR internsip**).
+- Bersedia ditempatkan di seluruh NKRI atau negara lain yang ditentukan Kejaksaan.
+- Tidak mengajukan pindah antarsatuan kerja/instansi dengan alasan pribadi paling singkat **5 tahun** sejak diangkat CPNS.
+- Tidak punya catatan kriminal (keterangan dari Polri); tidak terlibat organisasi terlarang atau ormas yang dicabut badan hukumnya.
+- Hanya 1 jabatan dalam 1 jenis formasi.
+
+## Dokumen yang diunggah di SSCASN (Bab VI)
+
+Semua berupa hasil pindai berwarna dari dokumen asli (format/ukuran file mengikuti ketentuan SSCASN; tidak disebut di pengumuman).
+
+| Dokumen | Untuk | Keterangan |
+|---|---|---|
+| Surat Pernyataan Pelamar (otomatis dari SSCASN) | semua | Tanda tangan pena tinta hitam + meterai Rp10.000 (elektronik/tempel) |
+| Surat Pernyataan Diri (format Kejaksaan) | semua | Unduh dari biropeg.kejaksaan.go.id / rekrutmen.kejaksaan.go.id / IG @biropegkejaksaan; tanda tangan pena tinta hitam + meterai Rp10.000 |
+| Transkrip + bukti akreditasi PT & prodi saat lulus (+ SK penyetaraan & konversi IPK untuk lulusan LN) | semua | Digabung **1 PDF**, diunggah di kolom transkrip |
+| STR asli yang masih berlaku (bukan internsip) | tenaga kesehatan | |
+| Sertifikat TOEFL iBT/PBT/CBT, IELTS, atau TOEIC | semua | Masih berlaku, ditandatangani pejabat berwenang |
+| Surat keterangan belum pernah menikah | Jaksa Ahli Pertama | Dari Lurah/Kepala Desa sesuai alamat KTP |
+| Surat keterangan dokter (tinggi badan, berat badan, BMI) | semua | Dari RS pemerintah/Puskesmas/faskes pemerintah; jika faskes swasta, ditandatangani dokter PNS dengan NIP |
+| Surat keterangan dokter jenis & derajat disabilitas + kemampuan fungsional, dan video aktivitas sehari-hari | Disabilitas | Surat dari faskes pemerintah; video misalnya mengoperasikan komputer, mengetik, menjangkau barang, naik/turun tangga, duduk/berdiri |
+| Akta kelahiran/surat keterangan lahir + surat keterangan Kepala Desa/Kepala Suku | Putra/Putri Papua | Keturunan asli Papua dari ayah dan/atau ibu |
+| Ijazah/transkrip/dokumen resmi berpredikat cum laude (+ surat kesetaraan untuk lulusan LN) | Cum laude | Di kolom unggahan khusus cum laude |
+
+## Tahapan & bobot nilai
+
+Sumber: Bab VII–VIII pengumuman.
+
+- **Seleksi administrasi:** MS/TMS, menggugurkan.
+- **SKD (40% nilai akhir):** CAT; boleh pakai nilai SKD 2024 sesuai Kepmen PANRB 674/2026. Ambang batas sama dengan nasional (lihat [`../passing-grade/README.md`](../passing-grade/README.md)). Peserta SKB maks. 3× kebutuhan jabatan.
+- **SKB (60% nilai akhir)**, dengan SKB tambahan yang disetujui Menteri PANRB (surat B/5931/M.SM.01.00/2026, 27 November 2026):
+
+| Komponen SKB | Bobot dalam nilai SKB | Isi |
+|---|---|---|
+| SKB CAT | 50% | Kompetensi teknis sesuai jabatan |
+| Tes Praktik Kerja | 40% | Jaksa: simulasi analisis berkas perkara → telaah perkara. Sandiman: simulasi penanganan insiden keamanan informasi → laporan analisis risiko + rekomendasi. Pranata Komputer: simulasi masalah komputer, jaringan, pengolahan data. Tenaga kesehatan: uji kasus berbasis skenario sesuai profesi |
+| Tes Wawancara | 10% | Integritas/etika/independensi, kemampuan akademik, pemecahan masalah, motivasi, komunikasi, adaptabilitas |
+| Tes Kesehatan | menggugurkan (MS/TMS) | Kesehatan jasmani (fisik, lab, radiologi, EKG, dll.), kesehatan jiwa, dan psikotes (kompetensi manajerial, sosial kultural, potensi kerja) |
+
+Peserta yang tidak hadir di salah satu tahap dinyatakan gugur.
+
+## Jadwal (Bab IX)
+
+Mengutip Surat Kepala BKN 7758/B-KS.04.01/SD/K/2026 (24 November 2026). Semua tanggal **sama** dengan jadwal nasional di [`../jadwal-syarat/jadwal.md`](../jadwal-syarat/jadwal.md), dengan pilihan berikut pada tanggal yang berbeda antarinstansi: pengumuman seleksi 25 November – 9 Desember 2026; seleksi administrasi 27 November 2026 – 4 Januari 2027; pengumuman pasca sanggah hasil akhir 29 April – 2 Mei 2027. SKB Non-CAT 3 – 12 April 2027, lokasinya ditetapkan Panitia Seleksi Instansi.
+
+## Kontak
+
+- Telepon / panggilan suara WhatsApp / SMS: **08111919414**, Senin–Jumat 09.00–16.00 WIB.
+- Email pengaduan: di teks hasil OCR tertulis `aduan.casn@,keiaksaan.qo.id_` (rusak). Kemungkinan `aduan.casn@kejaksaan.go.id` — **⚠️ cek ke dokumen asli**.
+- Pendaftaran dan seluruh proses seleksi tidak dipungut biaya; berkas lewat jasa kurir tidak diproses.
+
+## Rincian lokasi per baris lampiran Kepmen 638/2026 (parsial)
+
+> ⚠️ **Data parsial.** Lampiran Kepmen berjumlah **69 halaman**, tetapi PDF yang diterima hanya memuat halaman **1, 2, 8, 9, 10, dan 69** (94 dari 943 baris, alokasi 175 dari 1.660). Kepmen tidak membedakan jenis formasi; pembagian Umum/Cum laude/Disabilitas/Papua ada di tabel pengumuman di atas.
+
+Perbandingan dengan pengumuman: baris yang terbaca untuk **Apoteker (26), Asisten Apoteker (22), Dokter Subspesialis Neurologi (2), dan Terapis Gigi dan Mulut (7)** jumlahnya sudah sama dengan total jabatan itu di pengumuman, jadi lokasinya lengkap. Untuk **Psikolog Klinis** baru 3 dari 15, **Jaksa** 114 dari 600, **Sandiman** 1 dari 260; jabatan lain belum ada barisnya.
 
 Di lampiran, setiap unit penempatan diawali "Kejaksaan Agung | …". Awalan itu dihilangkan di bawah; tanda `›` menggantikan pemisah `|`. Kolom **Jenis formasi** tidak ada di lampiran Kepmen, jadi diisi "–".
 
@@ -152,7 +282,9 @@ Semua baris di bawah: **Jaksa Ahli Pertama**, kualifikasi **S-1 Ilmu Hukum / S-1
 
 Singkatan di tabel ini: **Kejati** = Kejaksaan Tinggi, **Kejari** = Kejaksaan Negeri (di lampiran ditulis lengkap).
 
-### Baris terakhir lampiran (hal. 69, kelompok tidak terlihat)
+### Baris terakhir lampiran (hal. 69)
+
+Judul kelompok tidak terlihat di halaman ini, tetapi menurut pengumuman Sandiman Ahli Pertama termasuk **Tenaga Teknis** (kelompok C).
 
 | No | Jabatan | Kuota | Kualifikasi pendidikan | Lokasi | Jenis formasi |
 |---|---|---|---|---|---|
@@ -161,13 +293,14 @@ Singkatan di tabel ini: **Kejati** = Kejaksaan Tinggi, **Kejari** = Kejaksaan Ne
 ## Catatan
 
 - Ketentuan dalam Kepmen PANRB 638/2026 yang relevan bagi pelamar:
-  - **KEDUA:** syarat **Surat Tanda Registrasi (STR)** untuk Jabatan Fungsional Kesehatan merujuk ke Surat Edaran Dirjen SDM Kesehatan Nomor HK.02.02/F/4023/2026 tentang Persyaratan Kualifikasi Pendidikan dan STR dalam rangka Pengadaan CASN Jabatan Fungsional Kesehatan.
-  - **KETIGA:** syarat jabatan untuk **jabatan pelaksana klasifikasi teknisi** merujuk ke Lampiran III Kepmen PANRB Nomor 282 Tahun 2025 tentang Jabatan Pelaksana ASN di Lingkungan Instansi Pemerintah.
-  - **KEEMPAT:** pengisian kebutuhan dilaksanakan oleh Pejabat Pembina Kepegawaian Kejaksaan Agung.
+  - **KEDUA:** syarat **STR** untuk Jabatan Fungsional Kesehatan merujuk ke SE Dirjen SDM Kesehatan Nomor HK.02.02/F/4023/2026 (lihat [`../jadwal-syarat/syarat-jf-kesehatan.md`](../jadwal-syarat/syarat-jf-kesehatan.md)). Pengumuman Kejaksaan lebih ketat: **semua** pelamar tenaga kesehatan wajib STR yang berlaku, bukan STR internsip.
+  - **KETIGA:** syarat jabatan pelaksana klasifikasi teknisi merujuk ke Lampiran III Kepmen PANRB Nomor 282 Tahun 2025.
+  - **KEEMPAT:** pengisian kebutuhan dilaksanakan oleh PPK Kejaksaan Agung.
   - **KEENAM:** berlaku sejak ditetapkan (11 November 2026); bila ada kekeliruan akan diubah sebagaimana mestinya.
-- Lampiran hanya mencantumkan **alokasi CPNS** (tidak ada PPPK) dan **tidak** membedakan jenis formasi (Umum, Cumlaude, Disabilitas, Putra/Putri Papua, dll). Rincian itu biasanya ada di pengumuman seleksi Kejaksaan sendiri, yang belum ada di repo.
-- **Belum tercatat:** total keseluruhan, lampiran hal. 3–7 dan 11–68, pengumuman seleksi Kejaksaan (jadwal, syarat khusus seperti IPK/tinggi badan/usia, dokumen unggah, tahapan SKB).
+- Formasi hanya **CPNS** (tidak ada PPPK).
+- **Belum tercatat:** lampiran Kepmen hal. 3–7 dan 11–68 (rincian lokasi sebagian besar formasi).
 
 ## Riwayat perubahan
 
 - 2026-11-28 — Data awal dari Kepmen PANRB Nomor 638 Tahun 2026 (11 November 2026), PDF pindaian berisi badan keputusan + lampiran hal. 1, 2, 8, 9, 10, 69 dari 69.
+- 2026-11-30 — Ditambah dari Pengumuman Kejaksaan PENG-1/C/Cp.2/11/2026: total formasi **1.660** (sebelumnya "belum diketahui, minimal 1.660"; tidak bertentangan, angkanya cocok dengan subtotal Kepmen), tabel 24 jabatan per jenis formasi, wilayah penempatan, syarat khusus (usia, IPK, akreditasi, BMI, tinggi badan, kondisi fisik, TOEFL/IELTS/TOEIC, belum menikah untuk Jaksa, STR), dokumen unggah, tahapan & bobot SKB, jadwal, dan kontak. Baris Kepmen No. 943 (Sandiman) dipastikan masuk Tenaga Teknis. Data lokasi dari Kepmen tidak diubah.
