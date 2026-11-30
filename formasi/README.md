@@ -7,6 +7,7 @@ misalnya `kementerian-keuangan.md`, `pemprov-jawa-barat.md`.
 
 | Instansi | Jenis | Total formasi | File |
 |---|---|---|---|
+| Kementerian Luar Negeri RI | Kementerian | 285 (273 Umum · 6 Putra/Putri Papua · 6 Disabilitas) | [`kementerian-luar-negeri.md`](kementerian-luar-negeri.md) |
 | Badan Pemeriksa Keuangan (BPK) | Lembaga | 952 | [`bpk.md`](bpk.md) |
 | Kementerian Hak Asasi Manusia RI | Kementerian | 1.000 | [`kementerian-ham.md`](kementerian-ham.md) |
 | Kementerian Hukum RI | Kementerian | 1.297 | [`kementerian-hukum.md`](kementerian-hukum.md) |
