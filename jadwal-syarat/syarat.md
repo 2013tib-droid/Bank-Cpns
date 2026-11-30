@@ -64,6 +64,15 @@ Sumber: Surat Edaran Dirjen SDM Kesehatan Kemenkes Nomor HK.02.02/F/4023/2026 (2
 Rincian lengkap di file instansi masing-masing.
 
 - **BPK** — IPK minimal 3,00. → [`bpk.md`](../formasi/bpk.md)
+- **BPKP** (Pengumuman KP.00.01/PENG-2/SU/02/2026, 27 November 2026) → [`bpkp.md`](../formasi/bpkp.md)
+  - IPK minimal 3,00; bersedia ditempatkan di seluruh NKRI atau negara lain.
+  - Ikatan wajib kerja 5 tahun; mundur selama ikatan didenda Rp50.000.000.
+  - Wajib unggah **transkrip nilai asli** (bukan transkrip sementara/fotokopi/legalisir).
+- **Kementerian Luar Negeri** (Pengumuman PENGUMUMAN/00006/KP/11/2026/03, 28 November 2026) → [`kementerian-luar-negeri.md`](../formasi/kementerian-luar-negeri.md)
+  - IPK minimal 2,80 untuk semua jabatan.
+  - Wajib sertifikat bahasa Inggris (TOEFL/EPT/TOEIC/IELTS); minimal TOEFL PBT 550 untuk Diplomat Umum, 500 Diplomat Papua, 525 Diplomat prodi bahasa asing (plus sertifikat HSK/DELF/TCF/TOAFL/TORFL), 475 untuk jabatan lain.
+  - Wajib unggah DRH format e-CASN Kemlu dan tangkapan layar akreditasi; scan dokumen asli berwarna; STR (bukan internship) untuk tenaga kesehatan.
+  - Bersedia ditempatkan di Perwakilan RI luar negeri, termasuk wilayah berisiko; tidak pindah instansi minimal 5 tahun. Mundur setelah lulus: dilarang melamar ASN 2 tahun anggaran.
 - **Mahkamah Agung** (Pengumuman 34/SEK/PENG.KP1.1.2/XI/2026, 27 November 2026) → [`mahkamah-agung.md`](../formasi/mahkamah-agung.md)
   - Batas usia **25 tahun** untuk Pengadministrasi Perkantoran/Petugas Pengamanan Persidangan (SLTA); 35 tahun untuk jabatan lain.
   - IPK ≥ 3,00 untuk Calon Hakim; ≥ 2,75 untuk jabatan S-1/D-III lain; SLTA rata-rata ijazah ≥ 7,0.
@@ -112,6 +121,8 @@ Dokumen **Kementerian Hukum** (Bab V) pada dasarnya sama, dengan perbedaan berik
 - BPK: https://rekrutmen-asn.bpk.go.id
 - Kementerian HAM: https://kemenham.go.id
 - Mahkamah Agung: https://www.mahkamahagung.go.id · https://rekrutmen.mahkamahagung.go.id/cpns2026
+- BPKP: https://rekrutmen.bpkp.go.id · surel rekrutmen@bpkp.go.id
+- Kementerian Luar Negeri: https://e-casn.kemlu.go.id · surel pengadaan.asn@kemlu.go.id
 - Kejaksaan Agung: https://biropeg.kejaksaan.go.id · https://rekrutmen.kejaksaan.go.id · Instagram @biropegkejaksaan
 - Kementerian Kehutanan: http://casn.kehutanan.go.id
 - Kementerian Hukum: https://casn.kemenkum.go.id · helpdesk https://layanan-casn.kemenkum.go.id
@@ -125,5 +136,7 @@ Dokumen **Kementerian Hukum** (Bab V) pada dasarnya sama, dengan perbedaan berik
 - 2026-11-28 — Ditambah perbedaan syarat dari Pengumuman Kementerian Hukum SEK.2-KP.02.01-326: batas usia per jenjang, larangan kontrak kerja/ikatan dinas, IPK 2,75 (termasuk D-III), catatan dokumen unggah, dan link. Syarat lama tidak diubah.
 - 2026-11-28 — Ditambah ketentuan nasional dari Kepmen PANRB 674/2026: pengecualian usia 40 tahun, sertifikasi keahlian, dasar syarat tambahan instansi, tabel kebutuhan khusus (cumlaude, disabilitas, diaspora, Papua, olahragawan), dan syarat JF Guru. Syarat lama tidak diubah; batas usia per jenjang Kemenkum tidak bertentangan karena Kepmen mengizinkan syarat tambahan dari PPK.
 - 2026-11-28 — Ditambah ringkasan syarat khusus Mahkamah Agung (Pengumuman 34/SEK/PENG.KP1.1.2/XI/2026) dan link MA. Syarat lama tidak diubah.
+- 2026-11-30 — Ditambah ringkasan syarat khusus BPKP (Pengumuman KP.00.01/PENG-2/SU/02/2026) dan link BPKP. Syarat lama tidak diubah.
+- 2026-11-30 — Ditambah ringkasan syarat khusus Kementerian Luar Negeri (Pengumuman PENGUMUMAN/00006/KP/11/2026/03) dan link e-CASN Kemlu. Syarat lama tidak diubah.
 - 2026-11-30 — Ditambah ringkasan syarat khusus Kejaksaan Agung (Pengumuman PENG-1/C/Cp.2/11/2026), IPK Kejaksaan, dan link Kejaksaan. Syarat lama tidak diubah.
 - 2026-11-30 — Ditambah ringkasan syarat khusus Kementerian Kehutanan (Pengumuman PG.2/MENHUT-SETJEN/ROSDM/PEG.02/11/2026), nilai minimum ijazahnya, dan link. Syarat lama tidak diubah.

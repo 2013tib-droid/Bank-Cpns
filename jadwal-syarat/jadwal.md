@@ -6,6 +6,10 @@ Sumber: Surat Kepala BKN Nomor 7758/B-KS.04.01/SD/K/2026 tanggal 24 November 202
 
 Pengumuman Mahkamah Agung Nomor 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026), Bab IX, juga memuat jadwal yang sama, kecuali awal seleksi administrasi (lihat catatan).
 
+Pengumuman BPKP Nomor KP.00.01/PENG-2/SU/02/2026 (27 November 2026), Bab C.3, memuat 27 tahapan yang sama persis dengan KemenHAM (seleksi administrasi mulai 27 November 2026; pengumuman hasil akhir pasca sanggah 29 April – 2 Mei 2027, sama dengan BPK).
+
+Pengumuman Kementerian Luar Negeri PENGUMUMAN/00006/KP/11/2026/03 (28 November 2026), Bab IX, memuat 25 tahapan; semua tanggalnya sama dengan tabel di bawah (tanpa baris pemetaan lokasi SKD dan pemetaan titik lokasi SKB). Seleksi administrasi mulai 27 November 2026; pengumuman pasca sanggah 29 April – 2 Mei 2027.
+
 Pengumuman Kejaksaan Agung Nomor PENG-1/C/Cp.2/11/2026 (November 2026), Bab IX, mengutip surat BKN yang sama; semua tanggalnya cocok dengan tabel di bawah (pengumuman seleksi 25 Nov – 9 Des 2026, seleksi administrasi mulai 27 Nov 2026, pengumuman hasil akhir setelah sanggah 29 Apr – 2 Mei 2027).
 
 Pengumuman Kementerian Kehutanan Nomor PG.2/MENHUT-SETJEN/ROSDM/PEG.02/11/2026 (27 November 2026), Bab VIII, juga memuat jadwal yang sama persis dengan Kejaksaan (tentatif).
@@ -13,7 +17,8 @@ Pengumuman Kementerian Kehutanan Nomor PG.2/MENHUT-SETJEN/ROSDM/PEG.02/11/2026 (
 | Tahapan | Tanggal | Sumber | Status |
 |---|---|---|---|
 | Pengumuman seleksi (BPK) | 27 November 2026 | Pengumuman BPK | resmi |
-| Pengumuman seleksi (Mahkamah Agung) | 27 November – 9 Desember 2026 | Pengumuman MA 34/SEK/PENG.KP1.1.2/XI/2026 | resmi |
+| Pengumuman seleksi (BPKP) | 27 November 2026 | Pengumuman BPKP KP.00.01/PENG-2/SU/02/2026 | resmi |
+| Pengumuman seleksi (Mahkamah Agung, Kemlu) | 27 November – 9 Desember 2026 | Pengumuman MA 34/SEK/PENG.KP1.1.2/XI/2026; Pengumuman Kemlu PENGUMUMAN/00006/KP/11/2026/03 | resmi |
 | Pengumuman seleksi (Kementerian HAM, Kementerian Hukum) | 25 November – 9 Desember 2026 | Pengumuman KemenHAM SEK-1143/2026; Pengumuman Kemenkum SEK.2-KP.02.01-326 | resmi |
 | Pendaftaran & unggah dokumen (https://daftar-sscasn.bkn.go.id) | 27 November – 21 Desember 2026 | Surat Ka. BKN 7758/2026 via pengumuman BPK; sama di Pengumuman KemenHAM SEK-1143/2026 | resmi (tentatif) |
 | Seleksi administrasi | 27 November 2026 – 4 Januari 2027 (KemenHAM) · 30 November 2026 – 4 Januari 2027 (MA) | Pengumuman KemenHAM SEK-1143/2026; Pengumuman MA | resmi — **mulai berbeda**, lihat catatan |
@@ -56,5 +61,7 @@ Catatan: jadwal dapat berubah sewaktu-waktu; pantau https://sscasn.bkn.go.id/ da
 - 2026-11-28 — Ditambah rincian tahapan dari Pengumuman Kementerian HAM SEK-1143.KP.02.01/2026 (Bab X). Tanggal yang sudah ada cocok, kecuali pengumuman hasil akhir setelah sanggah (BPK 29 Apr – 2 Mei vs KemenHAM 29 – 30 Apr 2027); keduanya dicantumkan. Alamat pendaftaran diganti ke https://daftar-sscasn.bkn.go.id sesuai pengumuman KemenHAM.
 - 2026-11-28 — Dicocokkan dengan Pengumuman Kementerian Hukum SEK.2-KP.02.01-326 (Bab VIII): semua tanggal sama dengan yang sudah ada; untuk pengumuman hasil akhir setelah sanggah, Kemenkum sama dengan BPK (29 Apr – 2 Mei 2027). Tidak ada angka yang ditimpa.
 - 2026-11-28 — Dicocokkan dengan Bab IX Pengumuman MA 34/SEK/PENG.KP1.1.2/XI/2026: tanggal sama dengan yang sudah ada, kecuali awal seleksi administrasi (MA 30 Nov vs KemenHAM 27 Nov 2026); keduanya dicantumkan. Ditambah baris pengumuman seleksi MA. Tidak ada angka yang ditimpa.
+- 2026-11-30 — Dicocokkan dengan Bab C.3 Pengumuman BPKP KP.00.01/PENG-2/SU/02/2026: semua 27 tahapan sama dengan yang sudah ada (seleksi administrasi mulai 27 Nov 2026 seperti KemenHAM; hasil akhir pasca sanggah 29 Apr – 2 Mei 2027 seperti BPK/Kemenkum/MA). Ditambah baris pengumuman seleksi BPKP. Tidak ada angka yang ditimpa.
+- 2026-11-30 — Dicocokkan dengan Bab IX Pengumuman Kemlu PENGUMUMAN/00006/KP/11/2026/03: semua tanggal sama dengan yang sudah ada. Baris pengumuman seleksi MA digabung dengan Kemlu (tanggal sama). Tidak ada angka yang ditimpa.
 - 2026-11-30 — Dicocokkan dengan Bab IX Pengumuman Kejaksaan PENG-1/C/Cp.2/11/2026: semua tanggal sama dengan yang sudah ada. Tidak ada angka yang ditimpa.
 - 2026-11-30 — Dicocokkan dengan Bab VIII Pengumuman Kemenhut PG.2/MENHUT-SETJEN/ROSDM/PEG.02/11/2026: semua tanggal sama dengan yang sudah ada. Tidak ada angka yang ditimpa.
