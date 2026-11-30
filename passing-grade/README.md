@@ -1,6 +1,6 @@
 # Passing Grade SKD CPNS 2026
 
-> Diperbarui: 2026-11-28 · **Sumber utama:** Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi Pengadaan PNS dan Nilai Ambang Batas SKD TA 2026, ditetapkan 20 November 2026 (salinan jdih.menpan.go.id, 24 halaman), diambil 2026-11-28 · Sumber pendukung: Pengumuman Sekjen BPK 01/B/S.Peng/SETJEN/KPG.02.01/11/2026, Pengumuman Kementerian HAM SEK-1143.KP.02.01/2026, Pengumuman Kementerian Hukum SEK.2-KP.02.01-326 (ketiganya 27 November 2026)
+> Diperbarui: 2026-11-30 · **Sumber utama:** Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi Pengadaan PNS dan Nilai Ambang Batas SKD TA 2026, ditetapkan 20 November 2026 (salinan jdih.menpan.go.id, 24 halaman), diambil 2026-11-28 · Sumber pendukung: Pengumuman Sekjen BPK 01/B/S.Peng/SETJEN/KPG.02.01/11/2026, Pengumuman Kementerian HAM SEK-1143.KP.02.01/2026, Pengumuman Kementerian Hukum SEK.2-KP.02.01-326 (ketiganya 27 November 2026)
 
 ## Nilai ambang batas (Kepmen 674/2026, Lampiran II)
 
@@ -17,7 +17,7 @@
 
 \* Kepmen **tidak** menyebut nilai kumulatif untuk kebutuhan umum — hanya TWK 65, TIU 80, TKP 166 (jumlahnya 311). Angka kumulatif 311 untuk Umum berasal dari pengumuman BPK.
 
-Pengumuman BPK, Kementerian HAM, dan Kementerian Hukum mengutip angka yang sama dengan Kepmen (Kemenkum menyebut "Putra/Putri Lulusan Terbaik" dan "Orang Asli Papua").
+Pengumuman BPK, Kementerian HAM, Kementerian Hukum, dan BPKP mengutip angka yang sama dengan Kepmen (Kemenkum menyebut "Putra/Putri Lulusan Terbaik" dan "Orang Asli Papua").
 
 ## Lolos ke SKB
 
@@ -27,6 +27,8 @@ Pengumuman BPK, Kementerian HAM, dan Kementerian Hukum mengutip angka yang sama 
 ## Bobot SKD dan SKB
 
 Menurut Pengumuman Mahkamah Agung 34/SEK/PENG.KP1.1.2/XI/2026 (27 November 2026): **SKD 40%, SKB 60%**; kelulusan akhir = integrasi keduanya oleh Panitia Seleksi Nasional. Komposisi SKB per jabatan MA ada di [`mahkamah-agung.md`](../formasi/mahkamah-agung.md#tahapan--bobot-nilai). Kementerian Hukum dan BPK juga memakai SKD 40% (lihat catatan di bagian skema penilaian).
+
+BPKP (Pengumuman KP.00.01/PENG-2/SU/02/2026): SKD 40%, SKB 60% = SKB CAT 30% + Psikotes 24% + Wawancara 6%. Psikotes punya ambang batas minimal **61**. Rincian di [`bpkp.md`](../formasi/bpkp.md#bobot-nilai-akhir).
 
 ## Memakai nilai SKD 2024 (Kepmen huruf F.6–F.7)
 
@@ -96,3 +98,4 @@ Kebutuhan khusus **disabilitas** dan **putra/putri Papua** hanya bisa diisi pela
 - 2026-11-28 — Ditambah baris Cumlaude (TIU 85, kumulatif 311) dan aturan pemakaian nilai SKD 2024 dari pengumuman Kementerian HAM SEK-1143.KP.02.01/2026. Angka lama tidak berubah.
 - 2026-11-28 — Diisi skema soal & penilaian SKD dari Pengumuman Kementerian Hukum SEK.2-KP.02.01-326; ambang batas di pengumuman itu cocok dengan yang sudah ada.
 - 2026-11-28 — Sumber utama diganti ke teks Kepmen PANRB 674/2026. Semua angka lama **cocok** dengan Kepmen. Ditambah: baris Diaspora (TIU 85, kumulatif 311) dan Olahragawan berprestasi; durasi 130 menit untuk disabilitas netra; rincian materi TIU; skema SKB nasional (90/120 menit, 80/100 soal, tambahan 10% KDKMP/KNMP); aturan pengisian kebutuhan yang belum terpenuhi. Dicatat bahwa kumulatif 311 untuk Umum tidak tertulis di Kepmen (berasal dari pengumuman BPK).
+- 2026-11-30 — Dicocokkan dengan Pengumuman BPKP KP.00.01/PENG-2/SU/02/2026: ambang batas Umum dan Disabilitas cocok. Ditambah bobot SKB BPKP dan ambang batas psikotes 61. Angka lama tidak berubah.

@@ -64,6 +64,10 @@ Sumber: Surat Edaran Dirjen SDM Kesehatan Kemenkes Nomor HK.02.02/F/4023/2026 (2
 Rincian lengkap di file instansi masing-masing.
 
 - **BPK** — IPK minimal 3,00. → [`bpk.md`](../formasi/bpk.md)
+- **BPKP** (Pengumuman KP.00.01/PENG-2/SU/02/2026, 27 November 2026) → [`bpkp.md`](../formasi/bpkp.md)
+  - IPK minimal 3,00; bersedia ditempatkan di seluruh NKRI atau negara lain.
+  - Ikatan wajib kerja 5 tahun; mundur selama ikatan didenda Rp50.000.000.
+  - Wajib unggah **transkrip nilai asli** (bukan transkrip sementara/fotokopi/legalisir).
 - **Mahkamah Agung** (Pengumuman 34/SEK/PENG.KP1.1.2/XI/2026, 27 November 2026) → [`mahkamah-agung.md`](../formasi/mahkamah-agung.md)
   - Batas usia **25 tahun** untuk Pengadministrasi Perkantoran/Petugas Pengamanan Persidangan (SLTA); 35 tahun untuk jabatan lain.
   - IPK ≥ 3,00 untuk Calon Hakim; ≥ 2,75 untuk jabatan S-1/D-III lain; SLTA rata-rata ijazah ≥ 7,0.
@@ -100,6 +104,7 @@ Dokumen **Kementerian Hukum** (Bab V) pada dasarnya sama, dengan perbedaan berik
 - BPK: https://rekrutmen-asn.bpk.go.id
 - Kementerian HAM: https://kemenham.go.id
 - Mahkamah Agung: https://www.mahkamahagung.go.id · https://rekrutmen.mahkamahagung.go.id/cpns2026
+- BPKP: https://rekrutmen.bpkp.go.id · surel rekrutmen@bpkp.go.id
 - Kementerian Hukum: https://casn.kemenkum.go.id · helpdesk https://layanan-casn.kemenkum.go.id
 - Cek akreditasi BAN-PT: https://service.banpt.or.id/bianglala/bianglala.php
 - Buku petunjuk SSCASN: https://sscasn.bkn.go.id/buku-petunjuk/
@@ -111,3 +116,4 @@ Dokumen **Kementerian Hukum** (Bab V) pada dasarnya sama, dengan perbedaan berik
 - 2026-11-28 — Ditambah perbedaan syarat dari Pengumuman Kementerian Hukum SEK.2-KP.02.01-326: batas usia per jenjang, larangan kontrak kerja/ikatan dinas, IPK 2,75 (termasuk D-III), catatan dokumen unggah, dan link. Syarat lama tidak diubah.
 - 2026-11-28 — Ditambah ketentuan nasional dari Kepmen PANRB 674/2026: pengecualian usia 40 tahun, sertifikasi keahlian, dasar syarat tambahan instansi, tabel kebutuhan khusus (cumlaude, disabilitas, diaspora, Papua, olahragawan), dan syarat JF Guru. Syarat lama tidak diubah; batas usia per jenjang Kemenkum tidak bertentangan karena Kepmen mengizinkan syarat tambahan dari PPK.
 - 2026-11-28 — Ditambah ringkasan syarat khusus Mahkamah Agung (Pengumuman 34/SEK/PENG.KP1.1.2/XI/2026) dan link MA. Syarat lama tidak diubah.
+- 2026-11-30 — Ditambah ringkasan syarat khusus BPKP (Pengumuman KP.00.01/PENG-2/SU/02/2026) dan link BPKP. Syarat lama tidak diubah.
