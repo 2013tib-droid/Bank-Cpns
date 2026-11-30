@@ -32,6 +32,10 @@ BPKP (Pengumuman KP.00.01/PENG-2/SU/02/2026): SKD 40%, SKB 60% = SKB CAT 30% + P
 
 Kementerian Luar Negeri (Pengumuman PENGUMUMAN/00006/KP/11/2026/03): SKD 40%, SKB 60% = Tes Substansi Jabatan CAT 50% + Tes Kemampuan Bahasa Asing 40% + Esai & Wawancara 10% (Diplomat, Penata Kanselerai, Pranata Informasi Diplomatik), atau CAT 50% + Esai 40% + Wawancara 10% (jabatan lain); pemeriksaan kesehatan fisik & psikis bersifat gugur. Rincian di [`kementerian-luar-negeri.md`](../formasi/kementerian-luar-negeri.md#tahapan--bobot-nilai-bab-viii).
 
+Pengumuman Kejaksaan Agung PENG-1/C/Cp.2/11/2026 juga **SKD 40%, SKB 60%**, dengan SKB terdiri atas CAT 50%, Tes Praktik Kerja 40%, Wawancara 10%, plus Tes Kesehatan (jasmani, jiwa, psikotes) yang menggugurkan. Ambang batas SKD yang dikutip sama dengan Kepmen 674/2026. Rincian di [`kejaksaan-agung.md`](../formasi/kejaksaan-agung.md#tahapan--bobot-nilai).
+
+Pengumuman Kementerian Kehutanan PG.2/MENHUT-SETJEN/ROSDM/PEG.02/11/2026 juga **SKD 40%, SKB 60%**. Untuk jabatan kehutanan, nilai SKB = SKB CAT 50–90% + tes kesamaptaan 30–40% (Polisi Kehutanan, Manggala Agni) + sertifikat kompetensi 10%, dengan tes kesehatan MS/TMS untuk Polisi Kehutanan. Rincian di [`kementerian-kehutanan.md`](../formasi/kementerian-kehutanan.md#komposisi-nilai-skb-jabatan-kehutanan).
+
 ## Memakai nilai SKD 2024 (Kepmen huruf F.6–F.7)
 
 Pelamar CPNS 2026 boleh memakai nilai SKD seleksi PNS TA 2024 dengan syarat:
@@ -102,3 +106,5 @@ Kebutuhan khusus **disabilitas** dan **putra/putri Papua** hanya bisa diisi pela
 - 2026-11-28 — Sumber utama diganti ke teks Kepmen PANRB 674/2026. Semua angka lama **cocok** dengan Kepmen. Ditambah: baris Diaspora (TIU 85, kumulatif 311) dan Olahragawan berprestasi; durasi 130 menit untuk disabilitas netra; rincian materi TIU; skema SKB nasional (90/120 menit, 80/100 soal, tambahan 10% KDKMP/KNMP); aturan pengisian kebutuhan yang belum terpenuhi. Dicatat bahwa kumulatif 311 untuk Umum tidak tertulis di Kepmen (berasal dari pengumuman BPK).
 - 2026-11-30 — Dicocokkan dengan Pengumuman BPKP KP.00.01/PENG-2/SU/02/2026: ambang batas Umum dan Disabilitas cocok. Ditambah bobot SKB BPKP dan ambang batas psikotes 61. Angka lama tidak berubah.
 - 2026-11-30 — Dicocokkan dengan Pengumuman Kemlu PENGUMUMAN/00006/KP/11/2026/03: ambang batas Umum, Papua, dan Disabilitas cocok. Ditambah bobot SKB Kemlu. Angka lama tidak berubah.
+- 2026-11-30 — Ditambah bobot SKD/SKB dan komposisi SKB Kejaksaan (Pengumuman PENG-1/C/Cp.2/11/2026). Ambang batas di pengumuman itu cocok dengan Kepmen 674/2026; tidak ada angka yang diubah.
+- 2026-11-30 — Ditambah bobot SKD/SKB dan komposisi SKB Kementerian Kehutanan. Pengumuman itu merujuk ambang batas ke Kepmen 674/2026; tidak ada angka yang diubah.
